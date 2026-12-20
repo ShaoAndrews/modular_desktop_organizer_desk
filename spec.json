@@ -1,0 +1,80 @@
+{
+  "views": {},
+  "dims": {
+    "speaker_length": {
+      "mm": 500.0,
+      "source": "user",
+      "why": "User specified soundbar length 500 mm"
+    },
+    "speaker_depth": {
+      "mm": 80.0,
+      "source": "user",
+      "why": "User specified soundbar depth 80 mm"
+    },
+    "speaker_height": {
+      "mm": 80.0,
+      "source": "user",
+      "why": "User specified soundbar height 80 mm"
+    },
+    "hub_length": {
+      "mm": 119.0,
+      "source": "user",
+      "why": "User specified triangular hub length 119 mm with right cable exit"
+    },
+    "hub_base_side": {
+      "mm": 96.5,
+      "source": "user",
+      "why": "User specified hub bottom side 96.5 mm resting flat"
+    },
+    "hub_front_side": {
+      "mm": 86.4,
+      "source": "user",
+      "why": "User specified hub front user-facing sloped side 86.4 mm"
+    },
+    "hub_back_side": {
+      "mm": 35.0,
+      "source": "user",
+      "why": "User specified hub rear side 35 mm"
+    },
+    "retract_body_depth": {
+      "mm": 55.0,
+      "source": "listing",
+      "tolerance_mm": 0.5,
+      "quote": "55mm (Hagibis retractable Type-C cable housing length)"
+    },
+    "retract_body_height": {
+      "mm": 51.0,
+      "source": "listing",
+      "tolerance_mm": 0.5,
+      "quote": "51mm (Hagibis retractable Type-C cable housing height)"
+    },
+    "retract_body_width": {
+      "mm": 25.0,
+      "source": "listing",
+      "tolerance_mm": 0.5,
+      "quote": "25mm (Hagibis retractable Type-C cable housing thickness)"
+    },
+    "retract_plug_width": {
+      "mm": 11.0,
+      "source": "listing",
+      "tolerance_mm": 0.5,
+      "quote": "11mm (Type-C connector shell width)"
+    },
+    "retract_plug_thick": {
+      "mm": 6.6,
+      "source": "listing",
+      "tolerance_mm": 0.5,
+      "quote": "6.6mm (Type-C connector shell thickness)"
+    },
+    "retract_plug_len": {
+      "mm": 22.0,
+      "source": "listing",
+      "tolerance_mm": 0.5,
+      "quote": "22mm (Type-C connector shell length)"
+    }
+  },
+  "unknowns": [
+    "Triangular hub right-side cable exit vertical offset & bend radius: generously left open (18 mm channel) along the middle/rear right side of the hub bay.",
+    "Soundbar rear cable port location: generous rear cable pass-through slots provided across all 3 soundbar segments."
+  ]
+}

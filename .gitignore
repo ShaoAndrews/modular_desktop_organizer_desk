@@ -1,0 +1,15 @@
+# Temporary BambuStudio runtime cache & heavy G-code artifacts
+studio-datadir/
+slice/*.gcode
+slice/*.gcode.3mf
+
+# External reference page cache & intermediate verification images
+ref_pages/
+guide_assets/hub_endcap_verify*.png
+guide_assets/hub_endcap_fitted.png
+
+# Python / OS noise
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

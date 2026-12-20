@@ -1,0 +1,2417 @@
+{
+  "brief": {
+    "prompt": "modular desktop organizer desk",
+    "slug": "modular_desktop_organizer_desk",
+    "intent": "utility",
+    "target_size_mm": null,
+    "material": "PLA",
+    "color_name": null,
+    "text": null,
+    "assumptions": [
+      "No size given; CAD/mesh must carry dimensions."
+    ]
+  },
+  "job_dir": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk",
+  "status": "ready_for_review",
+  "printer": {
+    "key": "x2d-0.4",
+    "name": "Bambu Lab X2D",
+    "nozzles": 2,
+    "nozzle_mm": 0.4,
+    "bed_mm": [
+      256.0,
+      256.0,
+      261.0
+    ],
+    "layer_mm": 0.2,
+    "supports": false,
+    "filament": "Bambu PLA Basic @BBL X2D 0.4 nozzle",
+    "bed_type": "Textured PEI Plate",
+    "filament_cost_per_kg": 19.99,
+    "slicer": "bambu",
+    "slicer_name": "Bambu Studio",
+    "summary": "Bambu Lab X2D, 0.4 mm nozzle, 0.20 mm layers, Bambu PLA Basic, textured PEI, supports off"
+  },
+  "spec": {
+    "dims": {
+      "speaker_length": {
+        "mm": 500.0,
+        "source": "user",
+        "why": "User specified soundbar length 500 mm"
+      },
+      "speaker_depth": {
+        "mm": 80.0,
+        "source": "user",
+        "why": "User specified soundbar depth 80 mm"
+      },
+      "speaker_height": {
+        "mm": 80.0,
+        "source": "user",
+        "why": "User specified soundbar height 80 mm"
+      },
+      "hub_length": {
+        "mm": 119.0,
+        "source": "user",
+        "why": "User specified triangular hub length 119 mm with right cable exit"
+      },
+      "hub_base_side": {
+        "mm": 96.5,
+        "source": "user",
+        "why": "User specified hub bottom side 96.5 mm resting flat"
+      },
+      "hub_front_side": {
+        "mm": 86.4,
+        "source": "user",
+        "why": "User specified hub front user-facing sloped side 86.4 mm"
+      },
+      "hub_back_side": {
+        "mm": 35.0,
+        "source": "user",
+        "why": "User specified hub rear side 35 mm"
+      },
+      "retract_body_depth": {
+        "mm": 55.0,
+        "source": "listing",
+        "tolerance_mm": 0.5,
+        "quote": "55mm (Hagibis retractable Type-C cable housing length)"
+      },
+      "retract_body_height": {
+        "mm": 51.0,
+        "source": "listing",
+        "tolerance_mm": 0.5,
+        "quote": "51mm (Hagibis retractable Type-C cable housing height)"
+      },
+      "retract_body_width": {
+        "mm": 25.0,
+        "source": "listing",
+        "tolerance_mm": 0.5,
+        "quote": "25mm (Hagibis retractable Type-C cable housing thickness)"
+      },
+      "retract_plug_width": {
+        "mm": 11.0,
+        "source": "listing",
+        "tolerance_mm": 0.5,
+        "quote": "11mm (Type-C connector shell width)"
+      },
+      "retract_plug_thick": {
+        "mm": 6.6,
+        "source": "listing",
+        "tolerance_mm": 0.5,
+        "quote": "6.6mm (Type-C connector shell thickness)"
+      },
+      "retract_plug_len": {
+        "mm": 22.0,
+        "source": "listing",
+        "tolerance_mm": 0.5,
+        "quote": "22mm (Type-C connector shell length)"
+      }
+    },
+    "unknowns": [
+      "Triangular hub right-side cable exit vertical offset & bend radius: generously left open (18 mm channel) along the middle/rear right side of the hub bay.",
+      "Soundbar rear cable port location: generous rear cable pass-through slots provided across all 3 soundbar segments."
+    ]
+  },
+  "model": {
+    "blender": "C:\\Program Files\\Blender Foundation\\Blender 5.1\\blender.exe",
+    "script": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\model.py",
+    "mesh": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\modular_desktop_organizer_desk.stl",
+    "params": {
+      "prompt": "modular desktop organizer desk",
+      "slug": "modular_desktop_organizer_desk",
+      "text": null,
+      "intent": "utility",
+      "size_mm": null,
+      "color": null,
+      "material": "PLA",
+      "dims": {
+        "speaker_length": 500.0,
+        "speaker_depth": 80.0,
+        "speaker_height": 80.0,
+        "hub_length": 119.0,
+        "hub_base_side": 96.5,
+        "hub_front_side": 86.4,
+        "hub_back_side": 35.0,
+        "retract_body_depth": 55.0,
+        "retract_body_height": 51.0,
+        "retract_body_width": 25.0,
+        "retract_plug_width": 11.0,
+        "retract_plug_thick": 6.6,
+        "retract_plug_len": 22.0
+      },
+      "fit": {
+        "press": 0.05,
+        "snug": 0.1,
+        "slide": 0.2,
+        "free": 0.35
+      }
+    },
+    "mesh_bytes": 113584,
+    "objects_joined": 20,
+    "size_mm": [
+      784.0,
+      152.48674488067627,
+      146.3030242919922
+    ],
+    "non_manifold_edges": 0,
+    "parts": [
+      {
+        "color": "white",
+        "group": "mod_1_left",
+        "rotate": [
+          -90.0,
+          0.0,
+          0.0
+        ],
+        "plate": 1,
+        "settings": {},
+        "name": "mod_1_left",
+        "non_manifold_edges": 0,
+        "vertices": 118,
+        "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\mod_1_left.stl",
+        "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\mod_1_left.stl",
+        "print_size_mm": [
+          132.0,
+          98.00000762939453,
+          138.0
+        ],
+        "filament": 1,
+        "object": "mod_1_left"
+      },
+      {
+        "color": "white",
+        "group": "mod_5_hub",
+        "rotate": [
+          111.1515,
+          0.0,
+          0.0
+        ],
+        "plate": 1,
+        "settings": {},
+        "name": "mod_5_hub",
+        "non_manifold_edges": 0,
+        "vertices": 212,
+        "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\mod_5_hub.stl",
+        "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\mod_5_hub.stl",
+        "print_size_mm": [
+          150.0,
+          141.19296264648438,
+          128.702880859375
+        ],
+        "filament": 1,
+        "object": "mod_5_hub"
+      },
+      {
+        "color": "white",
+        "group": "mod_2_spk_l",
+        "rotate": [
+          -90.0,
+          0.0,
+          0.0
+        ],
+        "plate": 2,
+        "settings": {},
+        "name": "mod_2_spk_l",
+        "non_manifold_edges": 0,
+        "vertices": 102,
+        "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\mod_2_spk_l.stl",
+        "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\mod_2_spk_l.stl",
+        "print_size_mm": [
+          168.0,
+          98.00000762939453,
+          138.0
+        ],
+        "filament": 1,
+        "object": "mod_2_spk_l"
+      },
+      {
+        "color": "white",
+        "group": "mod_3_spk_m",
+        "rotate": [
+          -90.0,
+          0.0,
+          0.0
+        ],
+        "plate": 2,
+        "settings": {},
+        "name": "mod_3_spk_m",
+        "non_manifold_edges": 0,
+        "vertices": 144,
+        "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\mod_3_spk_m.stl",
+        "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\mod_3_spk_m.stl",
+        "print_size_mm": [
+          166.0,
+          98.00000762939453,
+          138.0
+        ],
+        "filament": 1,
+        "object": "mod_3_spk_m"
+      },
+      {
+        "color": "white",
+        "group": "mod_4_spk_r",
+        "rotate": [
+          -90.0,
+          0.0,
+          0.0
+        ],
+        "plate": 3,
+        "settings": {},
+        "name": "mod_4_spk_r",
+        "non_manifold_edges": 0,
+        "vertices": 110,
+        "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\mod_4_spk_r.stl",
+        "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\mod_4_spk_r.stl",
+        "print_size_mm": [
+          168.0,
+          98.00000762939453,
+          138.0
+        ],
+        "filament": 1,
+        "object": "mod_4_spk_r"
+      },
+      {
+        "color": "white",
+        "group": "kb_stand_l",
+        "rotate": [
+          0.0,
+          90.0,
+          0.0
+        ],
+        "plate": 3,
+        "settings": {},
+        "name": "kb_stand_l",
+        "non_manifold_edges": 0,
+        "vertices": 30,
+        "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\kb_stand_l.stl",
+        "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\kb_stand_l.stl",
+        "print_size_mm": [
+          59.590972900390625,
+          152.44063568115234,
+          60.0
+        ],
+        "filament": 1,
+        "object": "kb_stand_l"
+      },
+      {
+        "color": "white",
+        "group": "kb_stand_r",
+        "rotate": [
+          0.0,
+          90.0,
+          0.0
+        ],
+        "plate": 3,
+        "settings": {},
+        "name": "kb_stand_r",
+        "non_manifold_edges": 0,
+        "vertices": 30,
+        "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\kb_stand_r.stl",
+        "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\kb_stand_r.stl",
+        "print_size_mm": [
+          59.590980529785156,
+          152.44063568115234,
+          60.0
+        ],
+        "filament": 1,
+        "object": "kb_stand_r"
+      },
+      {
+        "color": "white",
+        "group": "watch_dock",
+        "rotate": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "plate": 3,
+        "settings": {},
+        "name": "watch_dock",
+        "non_manifold_edges": 0,
+        "vertices": 122,
+        "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\watch_dock.stl",
+        "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\watch_dock.stl",
+        "print_size_mm": [
+          59.49238967895508,
+          91.74619674682617,
+          7.100006103515625
+        ],
+        "filament": 1,
+        "object": "watch_dock"
+      },
+      {
+        "color": "white",
+        "group": "drawer_body",
+        "rotate": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "plate": 4,
+        "settings": {},
+        "name": "drawer_body",
+        "non_manifold_edges": 0,
+        "vertices": 69,
+        "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\drawer_body.stl",
+        "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\drawer_body.stl",
+        "print_size_mm": [
+          81.60000228881836,
+          120.8274154663086,
+          47.599998474121094
+        ],
+        "filament": 1,
+        "object": "drawer_body"
+      },
+      {
+        "color": "#FF6A1A",
+        "group": "drawer_body",
+        "rotate": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "plate": 4,
+        "settings": {},
+        "name": "drawer_handle",
+        "non_manifold_edges": 0,
+        "vertices": 16,
+        "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\drawer_handle.stl",
+        "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\drawer_handle.stl",
+        "print_size_mm": [
+          36.0,
+          19.755908966064453,
+          11.000000953674316
+        ],
+        "filament": 2,
+        "object": "drawer_body"
+      },
+      {
+        "color": "#FF6A1A",
+        "group": "retractable_case",
+        "rotate": [
+          111.1515,
+          0.0,
+          0.0
+        ],
+        "plate": 5,
+        "settings": {},
+        "name": "retractable_case",
+        "non_manifold_edges": 0,
+        "vertices": 32,
+        "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\retractable_case.stl",
+        "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\retractable_case.stl",
+        "print_size_mm": [
+          33.600006103515625,
+          108.87631225585938,
+          84.70834350585938
+        ],
+        "filament": 2,
+        "object": "retractable_case"
+      },
+      {
+        "color": "#FF6A1A",
+        "group": "hub_rear_plate",
+        "rotate": [
+          -90.0,
+          0.0,
+          0.0
+        ],
+        "plate": 5,
+        "settings": {},
+        "name": "hub_rear_plate",
+        "non_manifold_edges": 0,
+        "vertices": 62,
+        "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\hub_rear_plate.stl",
+        "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\hub_rear_plate.stl",
+        "print_size_mm": [
+          150.0,
+          81.60000228881836,
+          94.5
+        ],
+        "filament": 2,
+        "object": "hub_rear_plate"
+      },
+      {
+        "color": "#FF6A1A",
+        "group": "key_back_1",
+        "rotate": [
+          -90.0,
+          0.0,
+          0.0
+        ],
+        "plate": 5,
+        "settings": {},
+        "name": "key_back_1",
+        "non_manifold_edges": 0,
+        "vertices": 12,
+        "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\key_back_1.stl",
+        "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\key_back_1.stl",
+        "print_size_mm": [
+          23.79999542236328,
+          17.743846893310547,
+          6.0
+        ],
+        "filament": 2,
+        "object": "key_back_1"
+      },
+      {
+        "color": "#FF6A1A",
+        "group": "key_bot_1",
+        "rotate": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "plate": 5,
+        "settings": {},
+        "name": "key_bot_1",
+        "non_manifold_edges": 0,
+        "vertices": 8,
+        "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\key_bot_1.stl",
+        "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\key_bot_1.stl",
+        "print_size_mm": [
+          24.593833923339844,
+          23.899999618530273,
+          5.099999904632568
+        ],
+        "filament": 2,
+        "object": "key_bot_1"
+      },
+      {
+        "color": "#FF6A1A",
+        "group": "key_back_2",
+        "rotate": [
+          -90.0,
+          0.0,
+          0.0
+        ],
+        "plate": 5,
+        "settings": {},
+        "name": "key_back_2",
+        "non_manifold_edges": 0,
+        "vertices": 12,
+        "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\key_back_2.stl",
+        "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\key_back_2.stl",
+        "print_size_mm": [
+          23.79998779296875,
+          17.743846893310547,
+          6.0
+        ],
+        "filament": 2,
+        "object": "key_back_2"
+      },
+      {
+        "color": "#FF6A1A",
+        "group": "key_bot_2",
+        "rotate": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "plate": 5,
+        "settings": {},
+        "name": "key_bot_2",
+        "non_manifold_edges": 0,
+        "vertices": 8,
+        "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\key_bot_2.stl",
+        "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\key_bot_2.stl",
+        "print_size_mm": [
+          24.59381103515625,
+          23.899999618530273,
+          5.099999904632568
+        ],
+        "filament": 2,
+        "object": "key_bot_2"
+      },
+      {
+        "color": "#FF6A1A",
+        "group": "key_back_3",
+        "rotate": [
+          -90.0,
+          0.0,
+          0.0
+        ],
+        "plate": 5,
+        "settings": {},
+        "name": "key_back_3",
+        "non_manifold_edges": 0,
+        "vertices": 12,
+        "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\key_back_3.stl",
+        "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\key_back_3.stl",
+        "print_size_mm": [
+          23.79998779296875,
+          17.743846893310547,
+          6.0
+        ],
+        "filament": 2,
+        "object": "key_back_3"
+      },
+      {
+        "color": "#FF6A1A",
+        "group": "key_bot_3",
+        "rotate": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "plate": 5,
+        "settings": {},
+        "name": "key_bot_3",
+        "non_manifold_edges": 0,
+        "vertices": 8,
+        "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\key_bot_3.stl",
+        "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\key_bot_3.stl",
+        "print_size_mm": [
+          24.59381103515625,
+          23.899999618530273,
+          5.099999904632568
+        ],
+        "filament": 2,
+        "object": "key_bot_3"
+      },
+      {
+        "color": "#FF6A1A",
+        "group": "key_back_4",
+        "rotate": [
+          -90.0,
+          0.0,
+          0.0
+        ],
+        "plate": 5,
+        "settings": {},
+        "name": "key_back_4",
+        "non_manifold_edges": 0,
+        "vertices": 12,
+        "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\key_back_4.stl",
+        "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\key_back_4.stl",
+        "print_size_mm": [
+          23.800048828125,
+          17.743846893310547,
+          6.0
+        ],
+        "filament": 2,
+        "object": "key_back_4"
+      },
+      {
+        "color": "#FF6A1A",
+        "group": "key_bot_4",
+        "rotate": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "plate": 5,
+        "settings": {},
+        "name": "key_bot_4",
+        "non_manifold_edges": 0,
+        "vertices": 8,
+        "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\key_bot_4.stl",
+        "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\key_bot_4.stl",
+        "print_size_mm": [
+          24.5938720703125,
+          23.899999618530273,
+          5.099999904632568
+        ],
+        "filament": 2,
+        "object": "key_bot_4"
+      }
+    ],
+    "objects": [
+      {
+        "name": "mod_1_left",
+        "parts": [
+          "mod_1_left"
+        ],
+        "plate": 1,
+        "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\mod_1_left.stl",
+        "size_mm": [
+          132.0,
+          98.00000762939453,
+          138.0
+        ],
+        "fused": "single"
+      },
+      {
+        "name": "mod_5_hub",
+        "parts": [
+          "mod_5_hub"
+        ],
+        "plate": 1,
+        "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\mod_5_hub.stl",
+        "size_mm": [
+          150.0,
+          141.19296264648438,
+          128.702880859375
+        ],
+        "fused": "single"
+      },
+      {
+        "name": "mod_2_spk_l",
+        "parts": [
+          "mod_2_spk_l"
+        ],
+        "plate": 2,
+        "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\mod_2_spk_l.stl",
+        "size_mm": [
+          168.0,
+          98.00000762939453,
+          138.0
+        ],
+        "fused": "single"
+      },
+      {
+        "name": "mod_3_spk_m",
+        "parts": [
+          "mod_3_spk_m"
+        ],
+        "plate": 2,
+        "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\mod_3_spk_m.stl",
+        "size_mm": [
+          166.0,
+          98.00000762939453,
+          138.0
+        ],
+        "fused": "single"
+      },
+      {
+        "name": "mod_4_spk_r",
+        "parts": [
+          "mod_4_spk_r"
+        ],
+        "plate": 3,
+        "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\mod_4_spk_r.stl",
+        "size_mm": [
+          168.0,
+          98.00000762939453,
+          138.0
+        ],
+        "fused": "single"
+      },
+      {
+        "name": "kb_stand_l",
+        "parts": [
+          "kb_stand_l"
+        ],
+        "plate": 3,
+        "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\kb_stand_l.stl",
+        "size_mm": [
+          59.590972900390625,
+          152.44063568115234,
+          60.0
+        ],
+        "fused": "single"
+      },
+      {
+        "name": "kb_stand_r",
+        "parts": [
+          "kb_stand_r"
+        ],
+        "plate": 3,
+        "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\kb_stand_r.stl",
+        "size_mm": [
+          59.590980529785156,
+          152.44063568115234,
+          60.0
+        ],
+        "fused": "single"
+      },
+      {
+        "name": "watch_dock",
+        "parts": [
+          "watch_dock"
+        ],
+        "plate": 3,
+        "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\watch_dock.stl",
+        "size_mm": [
+          59.49238967895508,
+          91.74619674682617,
+          7.100006103515625
+        ],
+        "fused": "single"
+      },
+      {
+        "name": "drawer_body",
+        "parts": [
+          "drawer_body",
+          "drawer_handle"
+        ],
+        "plate": 4,
+        "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\drawer_body.stl",
+        "size_mm": [
+          81.60000228881836,
+          133.8274154663086,
+          47.599998474121094
+        ],
+        "fused": "union"
+      },
+      {
+        "name": "retractable_case",
+        "parts": [
+          "retractable_case"
+        ],
+        "plate": 5,
+        "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\retractable_case.stl",
+        "size_mm": [
+          33.600006103515625,
+          108.87631225585938,
+          84.70834350585938
+        ],
+        "fused": "single"
+      },
+      {
+        "name": "hub_rear_plate",
+        "parts": [
+          "hub_rear_plate"
+        ],
+        "plate": 5,
+        "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\hub_rear_plate.stl",
+        "size_mm": [
+          150.0,
+          81.60000228881836,
+          94.5
+        ],
+        "fused": "single"
+      },
+      {
+        "name": "key_back_1",
+        "parts": [
+          "key_back_1"
+        ],
+        "plate": 5,
+        "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\key_back_1.stl",
+        "size_mm": [
+          23.79999542236328,
+          17.743846893310547,
+          6.0
+        ],
+        "fused": "single"
+      },
+      {
+        "name": "key_bot_1",
+        "parts": [
+          "key_bot_1"
+        ],
+        "plate": 5,
+        "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\key_bot_1.stl",
+        "size_mm": [
+          24.593833923339844,
+          23.899999618530273,
+          5.099999904632568
+        ],
+        "fused": "single"
+      },
+      {
+        "name": "key_back_2",
+        "parts": [
+          "key_back_2"
+        ],
+        "plate": 5,
+        "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\key_back_2.stl",
+        "size_mm": [
+          23.79998779296875,
+          17.743846893310547,
+          6.0
+        ],
+        "fused": "single"
+      },
+      {
+        "name": "key_bot_2",
+        "parts": [
+          "key_bot_2"
+        ],
+        "plate": 5,
+        "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\key_bot_2.stl",
+        "size_mm": [
+          24.59381103515625,
+          23.899999618530273,
+          5.099999904632568
+        ],
+        "fused": "single"
+      },
+      {
+        "name": "key_back_3",
+        "parts": [
+          "key_back_3"
+        ],
+        "plate": 5,
+        "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\key_back_3.stl",
+        "size_mm": [
+          23.79998779296875,
+          17.743846893310547,
+          6.0
+        ],
+        "fused": "single"
+      },
+      {
+        "name": "key_bot_3",
+        "parts": [
+          "key_bot_3"
+        ],
+        "plate": 5,
+        "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\key_bot_3.stl",
+        "size_mm": [
+          24.59381103515625,
+          23.899999618530273,
+          5.099999904632568
+        ],
+        "fused": "single"
+      },
+      {
+        "name": "key_back_4",
+        "parts": [
+          "key_back_4"
+        ],
+        "plate": 5,
+        "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\key_back_4.stl",
+        "size_mm": [
+          23.800048828125,
+          17.743846893310547,
+          6.0
+        ],
+        "fused": "single"
+      },
+      {
+        "name": "key_bot_4",
+        "parts": [
+          "key_bot_4"
+        ],
+        "plate": 5,
+        "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\key_bot_4.stl",
+        "size_mm": [
+          24.5938720703125,
+          23.899999618530273,
+          5.099999904632568
+        ],
+        "fused": "single"
+      }
+    ],
+    "fits": [
+      {
+        "a": "mod_1_left",
+        "b": "mod_2_spk_l",
+        "contact": true,
+        "clearance_mm": 0.5,
+        "interference_mm": 0.0,
+        "declared": null,
+        "verdict": "clear"
+      },
+      {
+        "a": "mod_1_left",
+        "b": "watch_dock",
+        "contact": false,
+        "clearance_mm": 0.2,
+        "interference_mm": 0.0,
+        "declared": "slide",
+        "verdict": "ok"
+      },
+      {
+        "a": "mod_1_left",
+        "b": "drawer_body",
+        "contact": false,
+        "clearance_mm": 0.2,
+        "interference_mm": 0.0,
+        "declared": "slide",
+        "verdict": "ok"
+      },
+      {
+        "a": "mod_1_left",
+        "b": "drawer_handle",
+        "contact": false,
+        "clearance_mm": 0.2,
+        "interference_mm": 0.0,
+        "declared": null,
+        "verdict": "clear"
+      },
+      {
+        "a": "mod_1_left",
+        "b": "retractable_case",
+        "contact": false,
+        "clearance_mm": 0.2,
+        "interference_mm": 0.0,
+        "declared": "slide",
+        "verdict": "ok"
+      },
+      {
+        "a": "mod_1_left",
+        "b": "key_back_1",
+        "contact": false,
+        "clearance_mm": 0.1,
+        "interference_mm": 0.0,
+        "declared": "snug",
+        "verdict": "ok"
+      },
+      {
+        "a": "mod_1_left",
+        "b": "key_bot_1",
+        "contact": false,
+        "clearance_mm": 0.1,
+        "interference_mm": 0.0,
+        "declared": "snug",
+        "verdict": "ok"
+      },
+      {
+        "a": "mod_5_hub",
+        "b": "mod_4_spk_r",
+        "contact": true,
+        "clearance_mm": 1.185,
+        "interference_mm": 0.0,
+        "declared": null,
+        "verdict": "clear"
+      },
+      {
+        "a": "mod_5_hub",
+        "b": "hub_rear_plate",
+        "contact": true,
+        "clearance_mm": 0.2,
+        "interference_mm": 0.0,
+        "declared": "slide",
+        "verdict": "ok"
+      },
+      {
+        "a": "mod_5_hub",
+        "b": "key_back_4",
+        "contact": true,
+        "clearance_mm": null,
+        "interference_mm": 0.0,
+        "declared": null,
+        "verdict": "clear"
+      },
+      {
+        "a": "mod_5_hub",
+        "b": "key_bot_4",
+        "contact": false,
+        "clearance_mm": 0.1,
+        "interference_mm": 0.0,
+        "declared": "snug",
+        "verdict": "ok"
+      },
+      {
+        "a": "mod_2_spk_l",
+        "b": "mod_3_spk_m",
+        "contact": true,
+        "clearance_mm": null,
+        "interference_mm": 0.0,
+        "declared": null,
+        "verdict": "clear"
+      },
+      {
+        "a": "mod_2_spk_l",
+        "b": "kb_stand_l",
+        "contact": false,
+        "clearance_mm": 0.2,
+        "interference_mm": 0.0,
+        "declared": "slide",
+        "verdict": "ok"
+      },
+      {
+        "a": "mod_2_spk_l",
+        "b": "key_back_1",
+        "contact": false,
+        "clearance_mm": 0.1,
+        "interference_mm": 0.0,
+        "declared": "snug",
+        "verdict": "ok"
+      },
+      {
+        "a": "mod_2_spk_l",
+        "b": "key_bot_1",
+        "contact": false,
+        "clearance_mm": 0.1,
+        "interference_mm": 0.0,
+        "declared": "snug",
+        "verdict": "ok"
+      },
+      {
+        "a": "mod_2_spk_l",
+        "b": "key_back_2",
+        "contact": false,
+        "clearance_mm": 0.1,
+        "interference_mm": 0.0,
+        "declared": "snug",
+        "verdict": "ok"
+      },
+      {
+        "a": "mod_2_spk_l",
+        "b": "key_bot_2",
+        "contact": false,
+        "clearance_mm": 0.1,
+        "interference_mm": 0.0,
+        "declared": "snug",
+        "verdict": "ok"
+      },
+      {
+        "a": "mod_3_spk_m",
+        "b": "mod_4_spk_r",
+        "contact": true,
+        "clearance_mm": null,
+        "interference_mm": 0.0,
+        "declared": null,
+        "verdict": "clear"
+      },
+      {
+        "a": "mod_3_spk_m",
+        "b": "key_back_2",
+        "contact": false,
+        "clearance_mm": 0.1,
+        "interference_mm": 0.0,
+        "declared": "snug",
+        "verdict": "ok"
+      },
+      {
+        "a": "mod_3_spk_m",
+        "b": "key_bot_2",
+        "contact": false,
+        "clearance_mm": 0.1,
+        "interference_mm": 0.0,
+        "declared": "snug",
+        "verdict": "ok"
+      },
+      {
+        "a": "mod_3_spk_m",
+        "b": "key_back_3",
+        "contact": false,
+        "clearance_mm": 0.1,
+        "interference_mm": 0.0,
+        "declared": "snug",
+        "verdict": "ok"
+      },
+      {
+        "a": "mod_3_spk_m",
+        "b": "key_bot_3",
+        "contact": false,
+        "clearance_mm": 0.1,
+        "interference_mm": 0.0,
+        "declared": "snug",
+        "verdict": "ok"
+      },
+      {
+        "a": "mod_4_spk_r",
+        "b": "kb_stand_r",
+        "contact": false,
+        "clearance_mm": 0.2,
+        "interference_mm": 0.0,
+        "declared": "slide",
+        "verdict": "ok"
+      },
+      {
+        "a": "mod_4_spk_r",
+        "b": "hub_rear_plate",
+        "contact": true,
+        "clearance_mm": 0.2,
+        "interference_mm": 0.0,
+        "declared": null,
+        "verdict": "clear"
+      },
+      {
+        "a": "mod_4_spk_r",
+        "b": "key_back_3",
+        "contact": false,
+        "clearance_mm": 0.1,
+        "interference_mm": 0.0,
+        "declared": "snug",
+        "verdict": "ok"
+      },
+      {
+        "a": "mod_4_spk_r",
+        "b": "key_bot_3",
+        "contact": false,
+        "clearance_mm": 0.1,
+        "interference_mm": 0.0,
+        "declared": "snug",
+        "verdict": "ok"
+      },
+      {
+        "a": "mod_4_spk_r",
+        "b": "key_back_4",
+        "contact": false,
+        "clearance_mm": 0.1,
+        "interference_mm": 0.0,
+        "declared": "snug",
+        "verdict": "ok"
+      },
+      {
+        "a": "mod_4_spk_r",
+        "b": "key_bot_4",
+        "contact": false,
+        "clearance_mm": 0.1,
+        "interference_mm": 0.0,
+        "declared": "snug",
+        "verdict": "ok"
+      },
+      {
+        "a": "hub_rear_plate",
+        "b": "key_back_4",
+        "contact": false,
+        "clearance_mm": 0.1,
+        "interference_mm": 0.0,
+        "declared": "snug",
+        "verdict": "ok"
+      }
+    ],
+    "declared_fits": [
+      {
+        "a": "drawer_body",
+        "b": "mod_1_left",
+        "kind": "slide"
+      },
+      {
+        "a": "retractable_case",
+        "b": "mod_1_left",
+        "kind": "slide"
+      },
+      {
+        "a": "hub_rear_plate",
+        "b": "mod_5_hub",
+        "kind": "slide"
+      },
+      {
+        "a": "kb_stand_l",
+        "b": "mod_2_spk_l",
+        "kind": "slide"
+      },
+      {
+        "a": "kb_stand_r",
+        "b": "mod_4_spk_r",
+        "kind": "slide"
+      },
+      {
+        "a": "watch_dock",
+        "b": "mod_1_left",
+        "kind": "slide"
+      },
+      {
+        "a": "key_back_1",
+        "b": "mod_1_left",
+        "kind": "snug"
+      },
+      {
+        "a": "key_back_1",
+        "b": "mod_2_spk_l",
+        "kind": "snug"
+      },
+      {
+        "a": "key_bot_1",
+        "b": "mod_1_left",
+        "kind": "snug"
+      },
+      {
+        "a": "key_bot_1",
+        "b": "mod_2_spk_l",
+        "kind": "snug"
+      },
+      {
+        "a": "key_back_2",
+        "b": "mod_2_spk_l",
+        "kind": "snug"
+      },
+      {
+        "a": "key_back_2",
+        "b": "mod_3_spk_m",
+        "kind": "snug"
+      },
+      {
+        "a": "key_bot_2",
+        "b": "mod_2_spk_l",
+        "kind": "snug"
+      },
+      {
+        "a": "key_bot_2",
+        "b": "mod_3_spk_m",
+        "kind": "snug"
+      },
+      {
+        "a": "key_back_3",
+        "b": "mod_3_spk_m",
+        "kind": "snug"
+      },
+      {
+        "a": "key_back_3",
+        "b": "mod_4_spk_r",
+        "kind": "snug"
+      },
+      {
+        "a": "key_bot_3",
+        "b": "mod_3_spk_m",
+        "kind": "snug"
+      },
+      {
+        "a": "key_bot_3",
+        "b": "mod_4_spk_r",
+        "kind": "snug"
+      },
+      {
+        "a": "key_back_4",
+        "b": "mod_4_spk_r",
+        "kind": "snug"
+      },
+      {
+        "a": "key_back_4",
+        "b": "hub_rear_plate",
+        "kind": "snug"
+      },
+      {
+        "a": "key_bot_4",
+        "b": "mod_4_spk_r",
+        "kind": "snug"
+      },
+      {
+        "a": "key_bot_4",
+        "b": "mod_5_hub",
+        "kind": "snug"
+      }
+    ],
+    "buried": [],
+    "source": "blender"
+  },
+  "filaments": [
+    {
+      "filament": 1,
+      "color": "white",
+      "hex": "#FFFFFF",
+      "used_g": 1166.84
+    },
+    {
+      "filament": 2,
+      "color": "#ff6a1a",
+      "hex": "#FF6A1A",
+      "used_g": 109.51
+    }
+  ],
+  "mesh_metrics": {
+    "mod_1_left": {
+      "triangles": 248,
+      "size_mm": [
+        132.0,
+        98.00000762939453,
+        138.0
+      ],
+      "total_area_mm2": 158420.66697312996,
+      "downfacing_area_mm2": 11748.132703164236,
+      "overhang_area_mm2": 637.0575558031451,
+      "overhang_fraction": 0.004021303331030652,
+      "worst_overhang_slope_deg": 0.0,
+      "highest_overhang_mm": 92.0,
+      "bed_contact_area_mm2": 9553.915073871613,
+      "aspect_ratio": 1.4081631556792624,
+      "min_dimension_mm": 98.00000762939453,
+      "slope_threshold_deg": 45.0
+    },
+    "mod_5_hub": {
+      "triangles": 440,
+      "size_mm": [
+        150.0,
+        141.19296264648438,
+        128.702880859375
+      ],
+      "total_area_mm2": 136073.8383485557,
+      "downfacing_area_mm2": 42843.30711130521,
+      "overhang_area_mm2": 55.51231924583882,
+      "overhang_fraction": 0.0004079573261073372,
+      "worst_overhang_slope_deg": 21.151493282596135,
+      "highest_overhang_mm": 22.38311195373535,
+      "bed_contact_area_mm2": 9640.47915091066,
+      "aspect_ratio": 0.9115389212535915,
+      "min_dimension_mm": 128.702880859375,
+      "slope_threshold_deg": 45.0
+    },
+    "mod_2_spk_l": {
+      "triangles": 212,
+      "size_mm": [
+        168.0,
+        98.00000762939453,
+        138.0
+      ],
+      "total_area_mm2": 113025.35779186961,
+      "downfacing_area_mm2": 15302.851022566121,
+      "overhang_area_mm2": 546.9067521803614,
+      "overhang_fraction": 0.004838796911286599,
+      "worst_overhang_slope_deg": 37.99999919359428,
+      "highest_overhang_mm": 90.0,
+      "bed_contact_area_mm2": 12176.000144958496,
+      "aspect_ratio": 1.4081631556792624,
+      "min_dimension_mm": 98.00000762939453,
+      "slope_threshold_deg": 45.0
+    },
+    "mod_3_spk_m": {
+      "triangles": 296,
+      "size_mm": [
+        166.0,
+        98.00000762939453,
+        138.0
+      ],
+      "total_area_mm2": 107447.95931066156,
+      "downfacing_area_mm2": 15140.25727214568,
+      "overhang_area_mm2": 546.9067231348398,
+      "overhang_fraction": 0.0050899684521097536,
+      "worst_overhang_slope_deg": 37.99999919359428,
+      "highest_overhang_mm": 69.99999237060547,
+      "bed_contact_area_mm2": 12036.000141143799,
+      "aspect_ratio": 1.4081631556792624,
+      "min_dimension_mm": 98.00000762939453,
+      "slope_threshold_deg": 45.0
+    },
+    "mod_4_spk_r": {
+      "triangles": 228,
+      "size_mm": [
+        168.0,
+        98.00000762939453,
+        138.0
+      ],
+      "total_area_mm2": 113216.48560926487,
+      "downfacing_area_mm2": 15263.471414357688,
+      "overhang_area_mm2": 507.52703735304374,
+      "overhang_fraction": 0.0044828015515746686,
+      "worst_overhang_slope_deg": 37.99999919359428,
+      "highest_overhang_mm": 90.0,
+      "bed_contact_area_mm2": 12176.000144958496,
+      "aspect_ratio": 1.4081631556792624,
+      "min_dimension_mm": 98.00000762939453,
+      "slope_threshold_deg": 45.0
+    },
+    "kb_stand_l": {
+      "triangles": 60,
+      "size_mm": [
+        59.590972900390625,
+        152.44063568115234,
+        60.0
+      ],
+      "total_area_mm2": 38270.8024734894,
+      "downfacing_area_mm2": 2881.147449544005,
+      "overhang_area_mm2": 0.0,
+      "overhang_fraction": 0.0,
+      "worst_overhang_slope_deg": null,
+      "highest_overhang_mm": 0.0,
+      "bed_contact_area_mm2": 2881.147449544005,
+      "aspect_ratio": 1.0068639104163157,
+      "min_dimension_mm": 59.590972900390625,
+      "slope_threshold_deg": 45.0
+    },
+    "kb_stand_r": {
+      "triangles": 60,
+      "size_mm": [
+        59.590980529785156,
+        152.44063568115234,
+        60.0
+      ],
+      "total_area_mm2": 38270.803443597135,
+      "downfacing_area_mm2": 2881.147117841261,
+      "overhang_area_mm2": 0.0,
+      "overhang_fraction": 0.0,
+      "worst_overhang_slope_deg": null,
+      "highest_overhang_mm": 0.0,
+      "bed_contact_area_mm2": 2881.147117841261,
+      "aspect_ratio": 1.0068637815081831,
+      "min_dimension_mm": 59.590980529785156,
+      "slope_threshold_deg": 45.0
+    },
+    "watch_dock": {
+      "triangles": 240,
+      "size_mm": [
+        59.49238967895508,
+        91.74619674682617,
+        7.100006103515625
+      ],
+      "total_area_mm2": 13212.21970930026,
+      "downfacing_area_mm2": 6064.904676106776,
+      "overhang_area_mm2": 0.0,
+      "overhang_fraction": 0.0,
+      "worst_overhang_slope_deg": null,
+      "highest_overhang_mm": 0.0,
+      "bed_contact_area_mm2": 4486.338486112982,
+      "aspect_ratio": 0.11934309819844388,
+      "min_dimension_mm": 7.100006103515625,
+      "slope_threshold_deg": 45.0
+    },
+    "drawer_body": {
+      "triangles": 180,
+      "size_mm": [
+        81.60000228881836,
+        133.8274154663086,
+        47.599998474121094
+      ],
+      "total_area_mm2": 69770.07940738325,
+      "downfacing_area_mm2": 14039.031571367119,
+      "overhang_area_mm2": 0.0,
+      "overhang_fraction": 0.0,
+      "worst_overhang_slope_deg": null,
+      "highest_overhang_mm": 0.0,
+      "bed_contact_area_mm2": 10054.855955873296,
+      "aspect_ratio": 0.5833332982717786,
+      "min_dimension_mm": 47.599998474121094,
+      "slope_threshold_deg": 45.0
+    },
+    "retractable_case": {
+      "triangles": 68,
+      "size_mm": [
+        33.600006103515625,
+        108.87631225585938,
+        84.70834350585938
+      ],
+      "total_area_mm2": 38916.96754852314,
+      "downfacing_area_mm2": 7989.435393794645,
+      "overhang_area_mm2": 0.0,
+      "overhang_fraction": 0.0,
+      "worst_overhang_slope_deg": null,
+      "highest_overhang_mm": 0.0,
+      "bed_contact_area_mm2": 2040.3127135897857,
+      "aspect_ratio": 2.5210811940000273,
+      "min_dimension_mm": 33.600006103515625,
+      "slope_threshold_deg": 45.0
+    },
+    "hub_rear_plate": {
+      "triangles": 124,
+      "size_mm": [
+        150.0,
+        81.60000228881836,
+        94.5
+      ],
+      "total_area_mm2": 31164.862182800334,
+      "downfacing_area_mm2": 8788.40047454834,
+      "overhang_area_mm2": 24.0,
+      "overhang_fraction": 0.0007700980629795767,
+      "worst_overhang_slope_deg": 0.0,
+      "highest_overhang_mm": 6.5,
+      "bed_contact_area_mm2": 8764.40047454834,
+      "aspect_ratio": 1.1580882028106183,
+      "min_dimension_mm": 81.60000228881836,
+      "slope_threshold_deg": 45.0
+    },
+    "key_back_1": {
+      "triangles": 20,
+      "size_mm": [
+        23.79999542236328,
+        17.743846893310547,
+        6.0
+      ],
+      "total_area_mm2": 1210.3127323812273,
+      "downfacing_area_mm2": 351.4984339805087,
+      "overhang_area_mm2": 0.0,
+      "overhang_fraction": 0.0,
+      "worst_overhang_slope_deg": null,
+      "highest_overhang_mm": 0.0,
+      "bed_contact_area_mm2": 351.4984339805087,
+      "aspect_ratio": 0.33814538843107395,
+      "min_dimension_mm": 6.0,
+      "slope_threshold_deg": 45.0
+    },
+    "key_bot_1": {
+      "triangles": 12,
+      "size_mm": [
+        24.593833923339844,
+        23.899999618530273,
+        5.099999904632568
+      ],
+      "total_area_mm2": 1506.4646002188538,
+      "downfacing_area_mm2": 707.8302583797167,
+      "overhang_area_mm2": 0.0,
+      "overhang_fraction": 0.0,
+      "worst_overhang_slope_deg": null,
+      "highest_overhang_mm": 0.0,
+      "bed_contact_area_mm2": 400.2695614823606,
+      "aspect_ratio": 0.2133891207545631,
+      "min_dimension_mm": 5.099999904632568,
+      "slope_threshold_deg": 45.0
+    },
+    "key_back_2": {
+      "triangles": 20,
+      "size_mm": [
+        23.79998779296875,
+        17.743846893310547,
+        6.0
+      ],
+      "total_area_mm2": 1210.312418207349,
+      "downfacing_area_mm2": 351.49832130316645,
+      "overhang_area_mm2": 0.0,
+      "overhang_fraction": 0.0,
+      "worst_overhang_slope_deg": null,
+      "highest_overhang_mm": 0.0,
+      "bed_contact_area_mm2": 351.49832130316645,
+      "aspect_ratio": 0.33814538843107395,
+      "min_dimension_mm": 6.0,
+      "slope_threshold_deg": 45.0
+    },
+    "key_bot_2": {
+      "triangles": 12,
+      "size_mm": [
+        24.59381103515625,
+        23.899999618530273,
+        5.099999904632568
+      ],
+      "total_area_mm2": 1506.4636029332223,
+      "downfacing_area_mm2": 707.8299248513986,
+      "overhang_area_mm2": 0.0,
+      "overhang_fraction": 0.0,
+      "worst_overhang_slope_deg": null,
+      "highest_overhang_mm": 0.0,
+      "bed_contact_area_mm2": 400.2695614823606,
+      "aspect_ratio": 0.2133891207545631,
+      "min_dimension_mm": 5.099999904632568,
+      "slope_threshold_deg": 45.0
+    },
+    "key_back_3": {
+      "triangles": 20,
+      "size_mm": [
+        23.79998779296875,
+        17.743846893310547,
+        6.0
+      ],
+      "total_area_mm2": 1210.312418207349,
+      "downfacing_area_mm2": 351.49832130316645,
+      "overhang_area_mm2": 0.0,
+      "overhang_fraction": 0.0,
+      "worst_overhang_slope_deg": null,
+      "highest_overhang_mm": 0.0,
+      "bed_contact_area_mm2": 351.49832130316645,
+      "aspect_ratio": 0.33814538843107395,
+      "min_dimension_mm": 6.0,
+      "slope_threshold_deg": 45.0
+    },
+    "key_bot_3": {
+      "triangles": 12,
+      "size_mm": [
+        24.59381103515625,
+        23.899999618530273,
+        5.099999904632568
+      ],
+      "total_area_mm2": 1506.4636029332223,
+      "downfacing_area_mm2": 707.8299248513986,
+      "overhang_area_mm2": 0.0,
+      "overhang_fraction": 0.0,
+      "worst_overhang_slope_deg": null,
+      "highest_overhang_mm": 0.0,
+      "bed_contact_area_mm2": 400.2695614823606,
+      "aspect_ratio": 0.2133891207545631,
+      "min_dimension_mm": 5.099999904632568,
+      "slope_threshold_deg": 45.0
+    },
+    "key_back_4": {
+      "triangles": 20,
+      "size_mm": [
+        23.800048828125,
+        17.743846893310547,
+        6.0
+      ],
+      "total_area_mm2": 1210.3149315984142,
+      "downfacing_area_mm2": 351.4992227219045,
+      "overhang_area_mm2": 0.0,
+      "overhang_fraction": 0.0,
+      "worst_overhang_slope_deg": null,
+      "highest_overhang_mm": 0.0,
+      "bed_contact_area_mm2": 351.4992227219045,
+      "aspect_ratio": 0.33814538843107395,
+      "min_dimension_mm": 6.0,
+      "slope_threshold_deg": 45.0
+    },
+    "key_bot_4": {
+      "triangles": 12,
+      "size_mm": [
+        24.5938720703125,
+        23.899999618530273,
+        5.099999904632568
+      ],
+      "total_area_mm2": 1506.4662623628403,
+      "downfacing_area_mm2": 707.8308142615147,
+      "overhang_area_mm2": 0.0,
+      "overhang_fraction": 0.0,
+      "worst_overhang_slope_deg": null,
+      "highest_overhang_mm": 0.0,
+      "bed_contact_area_mm2": 400.2695614823606,
+      "aspect_ratio": 0.2133891207545631,
+      "min_dimension_mm": 5.099999904632568,
+      "slope_threshold_deg": 45.0
+    }
+  },
+  "fits": [
+    {
+      "a": "mod_1_left",
+      "b": "mod_2_spk_l",
+      "contact": true,
+      "clearance_mm": 0.5,
+      "interference_mm": 0.0,
+      "declared": null,
+      "verdict": "clear"
+    },
+    {
+      "a": "mod_1_left",
+      "b": "watch_dock",
+      "contact": false,
+      "clearance_mm": 0.2,
+      "interference_mm": 0.0,
+      "declared": "slide",
+      "verdict": "ok"
+    },
+    {
+      "a": "mod_1_left",
+      "b": "drawer_body",
+      "contact": false,
+      "clearance_mm": 0.2,
+      "interference_mm": 0.0,
+      "declared": "slide",
+      "verdict": "ok"
+    },
+    {
+      "a": "mod_1_left",
+      "b": "drawer_handle",
+      "contact": false,
+      "clearance_mm": 0.2,
+      "interference_mm": 0.0,
+      "declared": null,
+      "verdict": "clear"
+    },
+    {
+      "a": "mod_1_left",
+      "b": "retractable_case",
+      "contact": false,
+      "clearance_mm": 0.2,
+      "interference_mm": 0.0,
+      "declared": "slide",
+      "verdict": "ok"
+    },
+    {
+      "a": "mod_1_left",
+      "b": "key_back_1",
+      "contact": false,
+      "clearance_mm": 0.1,
+      "interference_mm": 0.0,
+      "declared": "snug",
+      "verdict": "ok"
+    },
+    {
+      "a": "mod_1_left",
+      "b": "key_bot_1",
+      "contact": false,
+      "clearance_mm": 0.1,
+      "interference_mm": 0.0,
+      "declared": "snug",
+      "verdict": "ok"
+    },
+    {
+      "a": "mod_5_hub",
+      "b": "mod_4_spk_r",
+      "contact": true,
+      "clearance_mm": 1.185,
+      "interference_mm": 0.0,
+      "declared": null,
+      "verdict": "clear"
+    },
+    {
+      "a": "mod_5_hub",
+      "b": "hub_rear_plate",
+      "contact": true,
+      "clearance_mm": 0.2,
+      "interference_mm": 0.0,
+      "declared": "slide",
+      "verdict": "ok"
+    },
+    {
+      "a": "mod_5_hub",
+      "b": "key_back_4",
+      "contact": true,
+      "clearance_mm": null,
+      "interference_mm": 0.0,
+      "declared": null,
+      "verdict": "clear"
+    },
+    {
+      "a": "mod_5_hub",
+      "b": "key_bot_4",
+      "contact": false,
+      "clearance_mm": 0.1,
+      "interference_mm": 0.0,
+      "declared": "snug",
+      "verdict": "ok"
+    },
+    {
+      "a": "mod_2_spk_l",
+      "b": "mod_3_spk_m",
+      "contact": true,
+      "clearance_mm": null,
+      "interference_mm": 0.0,
+      "declared": null,
+      "verdict": "clear"
+    },
+    {
+      "a": "mod_2_spk_l",
+      "b": "kb_stand_l",
+      "contact": false,
+      "clearance_mm": 0.2,
+      "interference_mm": 0.0,
+      "declared": "slide",
+      "verdict": "ok"
+    },
+    {
+      "a": "mod_2_spk_l",
+      "b": "key_back_1",
+      "contact": false,
+      "clearance_mm": 0.1,
+      "interference_mm": 0.0,
+      "declared": "snug",
+      "verdict": "ok"
+    },
+    {
+      "a": "mod_2_spk_l",
+      "b": "key_bot_1",
+      "contact": false,
+      "clearance_mm": 0.1,
+      "interference_mm": 0.0,
+      "declared": "snug",
+      "verdict": "ok"
+    },
+    {
+      "a": "mod_2_spk_l",
+      "b": "key_back_2",
+      "contact": false,
+      "clearance_mm": 0.1,
+      "interference_mm": 0.0,
+      "declared": "snug",
+      "verdict": "ok"
+    },
+    {
+      "a": "mod_2_spk_l",
+      "b": "key_bot_2",
+      "contact": false,
+      "clearance_mm": 0.1,
+      "interference_mm": 0.0,
+      "declared": "snug",
+      "verdict": "ok"
+    },
+    {
+      "a": "mod_3_spk_m",
+      "b": "mod_4_spk_r",
+      "contact": true,
+      "clearance_mm": null,
+      "interference_mm": 0.0,
+      "declared": null,
+      "verdict": "clear"
+    },
+    {
+      "a": "mod_3_spk_m",
+      "b": "key_back_2",
+      "contact": false,
+      "clearance_mm": 0.1,
+      "interference_mm": 0.0,
+      "declared": "snug",
+      "verdict": "ok"
+    },
+    {
+      "a": "mod_3_spk_m",
+      "b": "key_bot_2",
+      "contact": false,
+      "clearance_mm": 0.1,
+      "interference_mm": 0.0,
+      "declared": "snug",
+      "verdict": "ok"
+    },
+    {
+      "a": "mod_3_spk_m",
+      "b": "key_back_3",
+      "contact": false,
+      "clearance_mm": 0.1,
+      "interference_mm": 0.0,
+      "declared": "snug",
+      "verdict": "ok"
+    },
+    {
+      "a": "mod_3_spk_m",
+      "b": "key_bot_3",
+      "contact": false,
+      "clearance_mm": 0.1,
+      "interference_mm": 0.0,
+      "declared": "snug",
+      "verdict": "ok"
+    },
+    {
+      "a": "mod_4_spk_r",
+      "b": "kb_stand_r",
+      "contact": false,
+      "clearance_mm": 0.2,
+      "interference_mm": 0.0,
+      "declared": "slide",
+      "verdict": "ok"
+    },
+    {
+      "a": "mod_4_spk_r",
+      "b": "hub_rear_plate",
+      "contact": true,
+      "clearance_mm": 0.2,
+      "interference_mm": 0.0,
+      "declared": null,
+      "verdict": "clear"
+    },
+    {
+      "a": "mod_4_spk_r",
+      "b": "key_back_3",
+      "contact": false,
+      "clearance_mm": 0.1,
+      "interference_mm": 0.0,
+      "declared": "snug",
+      "verdict": "ok"
+    },
+    {
+      "a": "mod_4_spk_r",
+      "b": "key_bot_3",
+      "contact": false,
+      "clearance_mm": 0.1,
+      "interference_mm": 0.0,
+      "declared": "snug",
+      "verdict": "ok"
+    },
+    {
+      "a": "mod_4_spk_r",
+      "b": "key_back_4",
+      "contact": false,
+      "clearance_mm": 0.1,
+      "interference_mm": 0.0,
+      "declared": "snug",
+      "verdict": "ok"
+    },
+    {
+      "a": "mod_4_spk_r",
+      "b": "key_bot_4",
+      "contact": false,
+      "clearance_mm": 0.1,
+      "interference_mm": 0.0,
+      "declared": "snug",
+      "verdict": "ok"
+    },
+    {
+      "a": "hub_rear_plate",
+      "b": "key_back_4",
+      "contact": false,
+      "clearance_mm": 0.1,
+      "interference_mm": 0.0,
+      "declared": "snug",
+      "verdict": "ok"
+    }
+  ],
+  "fit_clearance_mm": {
+    "press": 0.05,
+    "snug": 0.1,
+    "slide": 0.2,
+    "free": 0.35
+  },
+  "parts": [
+    {
+      "name": "mod_1_left",
+      "object": "mod_1_left",
+      "plate": 1,
+      "color": "white",
+      "filament": 1,
+      "print_size_mm": [
+        132.0,
+        98.00000762939453,
+        138.0
+      ],
+      "settings": {}
+    },
+    {
+      "name": "mod_5_hub",
+      "object": "mod_5_hub",
+      "plate": 1,
+      "color": "white",
+      "filament": 1,
+      "print_size_mm": [
+        150.0,
+        141.19296264648438,
+        128.702880859375
+      ],
+      "settings": {}
+    },
+    {
+      "name": "mod_2_spk_l",
+      "object": "mod_2_spk_l",
+      "plate": 2,
+      "color": "white",
+      "filament": 1,
+      "print_size_mm": [
+        168.0,
+        98.00000762939453,
+        138.0
+      ],
+      "settings": {}
+    },
+    {
+      "name": "mod_3_spk_m",
+      "object": "mod_3_spk_m",
+      "plate": 2,
+      "color": "white",
+      "filament": 1,
+      "print_size_mm": [
+        166.0,
+        98.00000762939453,
+        138.0
+      ],
+      "settings": {}
+    },
+    {
+      "name": "mod_4_spk_r",
+      "object": "mod_4_spk_r",
+      "plate": 3,
+      "color": "white",
+      "filament": 1,
+      "print_size_mm": [
+        168.0,
+        98.00000762939453,
+        138.0
+      ],
+      "settings": {}
+    },
+    {
+      "name": "kb_stand_l",
+      "object": "kb_stand_l",
+      "plate": 3,
+      "color": "white",
+      "filament": 1,
+      "print_size_mm": [
+        59.590972900390625,
+        152.44063568115234,
+        60.0
+      ],
+      "settings": {}
+    },
+    {
+      "name": "kb_stand_r",
+      "object": "kb_stand_r",
+      "plate": 3,
+      "color": "white",
+      "filament": 1,
+      "print_size_mm": [
+        59.590980529785156,
+        152.44063568115234,
+        60.0
+      ],
+      "settings": {}
+    },
+    {
+      "name": "watch_dock",
+      "object": "watch_dock",
+      "plate": 3,
+      "color": "white",
+      "filament": 1,
+      "print_size_mm": [
+        59.49238967895508,
+        91.74619674682617,
+        7.100006103515625
+      ],
+      "settings": {}
+    },
+    {
+      "name": "drawer_body",
+      "object": "drawer_body",
+      "plate": 4,
+      "color": "white",
+      "filament": 1,
+      "print_size_mm": [
+        81.60000228881836,
+        120.8274154663086,
+        47.599998474121094
+      ],
+      "settings": {}
+    },
+    {
+      "name": "drawer_handle",
+      "object": "drawer_body",
+      "plate": 4,
+      "color": "#FF6A1A",
+      "filament": 2,
+      "print_size_mm": [
+        36.0,
+        19.755908966064453,
+        11.000000953674316
+      ],
+      "settings": {}
+    },
+    {
+      "name": "retractable_case",
+      "object": "retractable_case",
+      "plate": 5,
+      "color": "#FF6A1A",
+      "filament": 2,
+      "print_size_mm": [
+        33.600006103515625,
+        108.87631225585938,
+        84.70834350585938
+      ],
+      "settings": {}
+    },
+    {
+      "name": "hub_rear_plate",
+      "object": "hub_rear_plate",
+      "plate": 5,
+      "color": "#FF6A1A",
+      "filament": 2,
+      "print_size_mm": [
+        150.0,
+        81.60000228881836,
+        94.5
+      ],
+      "settings": {}
+    },
+    {
+      "name": "key_back_1",
+      "object": "key_back_1",
+      "plate": 5,
+      "color": "#FF6A1A",
+      "filament": 2,
+      "print_size_mm": [
+        23.79999542236328,
+        17.743846893310547,
+        6.0
+      ],
+      "settings": {}
+    },
+    {
+      "name": "key_bot_1",
+      "object": "key_bot_1",
+      "plate": 5,
+      "color": "#FF6A1A",
+      "filament": 2,
+      "print_size_mm": [
+        24.593833923339844,
+        23.899999618530273,
+        5.099999904632568
+      ],
+      "settings": {}
+    },
+    {
+      "name": "key_back_2",
+      "object": "key_back_2",
+      "plate": 5,
+      "color": "#FF6A1A",
+      "filament": 2,
+      "print_size_mm": [
+        23.79998779296875,
+        17.743846893310547,
+        6.0
+      ],
+      "settings": {}
+    },
+    {
+      "name": "key_bot_2",
+      "object": "key_bot_2",
+      "plate": 5,
+      "color": "#FF6A1A",
+      "filament": 2,
+      "print_size_mm": [
+        24.59381103515625,
+        23.899999618530273,
+        5.099999904632568
+      ],
+      "settings": {}
+    },
+    {
+      "name": "key_back_3",
+      "object": "key_back_3",
+      "plate": 5,
+      "color": "#FF6A1A",
+      "filament": 2,
+      "print_size_mm": [
+        23.79998779296875,
+        17.743846893310547,
+        6.0
+      ],
+      "settings": {}
+    },
+    {
+      "name": "key_bot_3",
+      "object": "key_bot_3",
+      "plate": 5,
+      "color": "#FF6A1A",
+      "filament": 2,
+      "print_size_mm": [
+        24.59381103515625,
+        23.899999618530273,
+        5.099999904632568
+      ],
+      "settings": {}
+    },
+    {
+      "name": "key_back_4",
+      "object": "key_back_4",
+      "plate": 5,
+      "color": "#FF6A1A",
+      "filament": 2,
+      "print_size_mm": [
+        23.800048828125,
+        17.743846893310547,
+        6.0
+      ],
+      "settings": {}
+    },
+    {
+      "name": "key_bot_4",
+      "object": "key_bot_4",
+      "plate": 5,
+      "color": "#FF6A1A",
+      "filament": 2,
+      "print_size_mm": [
+        24.5938720703125,
+        23.899999618530273,
+        5.099999904632568
+      ],
+      "settings": {}
+    }
+  ],
+  "slice_plan": {
+    "dry_run": true,
+    "studio": "C:\\Program Files\\Bambu Studio\\bambu-studio.exe",
+    "slicer": "Bambu Studio",
+    "project_command": [
+      "C:\\Program Files\\Bambu Studio\\bambu-studio.exe",
+      "--datadir",
+      "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\studio-datadir",
+      "--debug",
+      "2",
+      "--load-settings",
+      "C:\\Users\\Windows\\AppData\\Roaming\\uv\\tools\\print3d\\Lib\\site-packages\\print3d\\profiles\\x2d-0.4\\machine.json;C:\\Users\\Windows\\AppData\\Roaming\\uv\\tools\\print3d\\Lib\\site-packages\\print3d\\profiles\\x2d-0.4\\process.json",
+      "--load-filaments",
+      "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\filaments\\ffffff.json;C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\filaments\\ff6a1a.json",
+      "--curr-bed-type",
+      "Textured PEI Plate",
+      "--outputdir",
+      "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\slice",
+      "--export-3mf",
+      "modular_desktop_organizer_desk.3mf",
+      "--load-assemble-list",
+      "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\slice\\assemble.json"
+    ],
+    "command": [
+      "C:\\Program Files\\Bambu Studio\\bambu-studio.exe",
+      "--datadir",
+      "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\studio-datadir",
+      "--debug",
+      "2",
+      "--load-settings",
+      "C:\\Users\\Windows\\AppData\\Roaming\\uv\\tools\\print3d\\Lib\\site-packages\\print3d\\profiles\\x2d-0.4\\machine.json;C:\\Users\\Windows\\AppData\\Roaming\\uv\\tools\\print3d\\Lib\\site-packages\\print3d\\profiles\\x2d-0.4\\process.json",
+      "--load-filaments",
+      "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\filaments\\ffffff.json;C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\filaments\\ff6a1a.json",
+      "--curr-bed-type",
+      "Textured PEI Plate",
+      "--outputdir",
+      "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\slice",
+      "--slice",
+      "0",
+      "--export-3mf",
+      "modular_desktop_organizer_desk.gcode.3mf",
+      "--load-assemble-list",
+      "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\slice\\assemble.json"
+    ],
+    "request": {
+      "input_mesh": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\modular_desktop_organizer_desk.stl",
+      "output_3mf": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\slice\\modular_desktop_organizer_desk.gcode.3mf",
+      "output_project_3mf": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\slice\\modular_desktop_organizer_desk.3mf",
+      "machine": "C:\\Users\\Windows\\AppData\\Roaming\\uv\\tools\\print3d\\Lib\\site-packages\\print3d\\profiles\\x2d-0.4\\machine.json",
+      "process": "C:\\Users\\Windows\\AppData\\Roaming\\uv\\tools\\print3d\\Lib\\site-packages\\print3d\\profiles\\x2d-0.4\\process.json",
+      "filaments": [
+        "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\filaments\\ffffff.json",
+        "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\filaments\\ff6a1a.json"
+      ],
+      "datadir": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\studio-datadir",
+      "output_dir": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\slice",
+      "slice_plate": 0,
+      "bed_type": "Textured PEI Plate",
+      "assemble_list": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\slice\\assemble.json"
+    },
+    "open_in_studio": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\slice\\modular_desktop_organizer_desk.3mf",
+    "note": "Open the .3mf (not .gcode.3mf) in Bambu Studio File > Open. .gcode.3mf is a sliced print job and the Prepare tab reports no geometry."
+  },
+  "slice_result": {
+    "returncode": 0,
+    "output_3mf": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\slice\\modular_desktop_organizer_desk.gcode.3mf",
+    "output_project_3mf": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\slice\\modular_desktop_organizer_desk.3mf",
+    "output_size_bytes": 6794994
+  },
+  "inspection": {
+    "plates": [
+      {
+        "index": 1,
+        "gcode_path": "Metadata/plate_1.gcode",
+        "gcode_bytes": 17188532,
+        "md5_ok": true,
+        "png_path": "Metadata/plate_1.png",
+        "estimated_time": "9h 5m 50s",
+        "filament_g": 436.4,
+        "filament_mm": "143993.73",
+        "layer_count": 689
+      },
+      {
+        "index": 2,
+        "gcode_path": "Metadata/plate_2.gcode",
+        "gcode_bytes": 10730423,
+        "md5_ok": true,
+        "png_path": "Metadata/plate_2.png",
+        "estimated_time": "6h 42m 21s",
+        "filament_g": 327.2,
+        "filament_mm": "107962.14",
+        "layer_count": 689
+      },
+      {
+        "index": 3,
+        "gcode_path": "Metadata/plate_3.gcode",
+        "gcode_bytes": 11776730,
+        "md5_ok": true,
+        "png_path": "Metadata/plate_3.png",
+        "estimated_time": "6h 49m 56s",
+        "filament_g": 318.71,
+        "filament_mm": "105161.17",
+        "layer_count": 689
+      },
+      {
+        "index": 4,
+        "gcode_path": "Metadata/plate_4.gcode",
+        "gcode_bytes": 3431029,
+        "md5_ok": true,
+        "png_path": "Metadata/plate_4.png",
+        "estimated_time": "2h 15m 59s",
+        "filament_g": 84.53,
+        "filament_mm": "27891.67,1555.38",
+        "layer_count": 238
+      },
+      {
+        "index": 5,
+        "gcode_path": "Metadata/plate_5.gcode",
+        "gcode_bytes": 5485478,
+        "md5_ok": true,
+        "png_path": "Metadata/plate_5.png",
+        "estimated_time": "2h 42m 43s",
+        "filament_g": 104.8,
+        "filament_mm": "34581.04",
+        "layer_count": 471
+      }
+    ],
+    "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\slice\\modular_desktop_organizer_desk.gcode.3mf"
+  },
+  "plates": [
+    {
+      "plate": 1,
+      "objects": [
+        "mod_1_left",
+        "mod_5_hub"
+      ],
+      "png": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\slice\\modular_desktop_organizer_desk_plate_1.png",
+      "estimated_time": "9h 5m 50s",
+      "estimated_minutes": 545.8,
+      "filament_g": 436.4,
+      "layer_count": 689,
+      "printed_layers": 689,
+      "max_z_mm": 137.8,
+      "first_layer_mm": 1549.5681699999895,
+      "total_extruded_mm": 143993.71913000042,
+      "max_layer_growth": 3.3538872380967693,
+      "max_layer_growth_z": 5.2
+    },
+    {
+      "plate": 2,
+      "objects": [
+        "mod_2_spk_l",
+        "mod_3_spk_m"
+      ],
+      "png": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\slice\\modular_desktop_organizer_desk_plate_2.png",
+      "estimated_time": "6h 42m 21s",
+      "estimated_minutes": 402.4,
+      "filament_g": 327.2,
+      "layer_count": 689,
+      "printed_layers": 689,
+      "max_z_mm": 137.8,
+      "first_layer_mm": 1957.281729999912,
+      "total_extruded_mm": 107962.13320000001,
+      "max_layer_growth": 5.646900315951295,
+      "max_layer_growth_z": 5.2
+    },
+    {
+      "plate": 3,
+      "objects": [
+        "mod_4_spk_r",
+        "kb_stand_l",
+        "kb_stand_r",
+        "watch_dock"
+      ],
+      "png": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\slice\\modular_desktop_organizer_desk_plate_3.png",
+      "estimated_time": "6h 49m 56s",
+      "estimated_minutes": 409.9,
+      "filament_g": 318.71,
+      "layer_count": 689,
+      "printed_layers": 689,
+      "max_z_mm": 137.8,
+      "first_layer_mm": 1809.3851299999558,
+      "total_extruded_mm": 105161.15936999992,
+      "max_layer_growth": 3.323463932803155,
+      "max_layer_growth_z": 5.2
+    },
+    {
+      "plate": 4,
+      "objects": [
+        "drawer_body"
+      ],
+      "png": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\slice\\modular_desktop_organizer_desk_plate_4.png",
+      "estimated_time": "2h 15m 59s",
+      "estimated_minutes": 136.0,
+      "filament_g": 89.24,
+      "layer_count": 238,
+      "printed_layers": 238,
+      "max_z_mm": 47.6,
+      "first_layer_mm": 851.3402599999877,
+      "total_extruded_mm": 29447.047669999938,
+      "max_layer_growth": 5.897291561412679,
+      "max_layer_growth_z": 2.2
+    },
+    {
+      "plate": 5,
+      "objects": [
+        "retractable_case",
+        "hub_rear_plate",
+        "key_back_1",
+        "key_bot_1",
+        "key_back_2",
+        "key_bot_2",
+        "key_back_3",
+        "key_bot_3",
+        "key_back_4",
+        "key_bot_4"
+      ],
+      "png": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\slice\\modular_desktop_organizer_desk_plate_5.png",
+      "estimated_time": "2h 42m 43s",
+      "estimated_minutes": 162.7,
+      "filament_g": 104.8,
+      "layer_count": 471,
+      "printed_layers": 471,
+      "max_z_mm": 94.2,
+      "first_layer_mm": 1110.8287800000144,
+      "total_extruded_mm": 34581.037310000036,
+      "max_layer_growth": 2.6447425510477642,
+      "max_layer_growth_z": 5.2
+    }
+  ],
+  "plate_png": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\slice\\modular_desktop_organizer_desk_plate_1.png",
+  "slice_metrics": {
+    "estimated_minutes": 1656.8,
+    "filament_g": 1276.35,
+    "plates": 5
+  },
+  "advice": [
+    {
+      "code": "duration",
+      "severity": "note",
+      "message": "Estimated 546 min.",
+      "fix": "Scale the part down or raise layer height if that is longer than you want.",
+      "part": null
+    },
+    {
+      "code": "duration",
+      "severity": "note",
+      "message": "Estimated 402 min.",
+      "fix": "Scale the part down or raise layer height if that is longer than you want.",
+      "part": null
+    },
+    {
+      "code": "duration",
+      "severity": "note",
+      "message": "Estimated 410 min.",
+      "fix": "Scale the part down or raise layer height if that is longer than you want.",
+      "part": null
+    }
+  ],
+  "severity": "note",
+  "open_in_studio": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\slice\\modular_desktop_organizer_desk.3mf",
+  "next_step": "Open the .3mf in Bambu Studio (set up for the Bambu Lab X2D), check each plate, and print from there.",
+  "viewer": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\view.html"
+}

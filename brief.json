@@ -1,0 +1,12 @@
+{
+  "prompt": "modular desktop organizer desk",
+  "slug": "modular_desktop_organizer_desk",
+  "intent": "utility",
+  "target_size_mm": null,
+  "material": "PLA",
+  "color_name": null,
+  "text": null,
+  "assumptions": [
+    "No size given; CAD/mesh must carry dimensions."
+  ]
+}

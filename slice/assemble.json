@@ -1,0 +1,234 @@
+{
+  "plates": [
+    {
+      "plate_name": "plate 1",
+      "need_arrange": true,
+      "objects": [
+        {
+          "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\mod_1_left.stl",
+          "count": 1,
+          "filaments": [
+            1
+          ],
+          "assemble_index": [
+            0
+          ]
+        },
+        {
+          "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\mod_5_hub.stl",
+          "count": 1,
+          "filaments": [
+            1
+          ],
+          "assemble_index": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "plate_name": "plate 2",
+      "need_arrange": true,
+      "objects": [
+        {
+          "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\mod_2_spk_l.stl",
+          "count": 1,
+          "filaments": [
+            1
+          ],
+          "assemble_index": [
+            0
+          ]
+        },
+        {
+          "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\mod_3_spk_m.stl",
+          "count": 1,
+          "filaments": [
+            1
+          ],
+          "assemble_index": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "plate_name": "plate 3",
+      "need_arrange": true,
+      "objects": [
+        {
+          "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\mod_4_spk_r.stl",
+          "count": 1,
+          "filaments": [
+            1
+          ],
+          "assemble_index": [
+            0
+          ]
+        },
+        {
+          "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\kb_stand_l.stl",
+          "count": 1,
+          "filaments": [
+            1
+          ],
+          "assemble_index": [
+            0
+          ]
+        },
+        {
+          "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\kb_stand_r.stl",
+          "count": 1,
+          "filaments": [
+            1
+          ],
+          "assemble_index": [
+            0
+          ]
+        },
+        {
+          "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\watch_dock.stl",
+          "count": 1,
+          "filaments": [
+            1
+          ],
+          "assemble_index": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "plate_name": "plate 4",
+      "need_arrange": true,
+      "objects": [
+        {
+          "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\drawer_body.stl",
+          "count": 1,
+          "filaments": [
+            1
+          ],
+          "assemble_index": [
+            9
+          ]
+        },
+        {
+          "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\drawer_handle.stl",
+          "count": 1,
+          "filaments": [
+            2
+          ],
+          "assemble_index": [
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "plate_name": "plate 5",
+      "need_arrange": true,
+      "objects": [
+        {
+          "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\retractable_case.stl",
+          "count": 1,
+          "filaments": [
+            2
+          ],
+          "assemble_index": [
+            0
+          ]
+        },
+        {
+          "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\hub_rear_plate.stl",
+          "count": 1,
+          "filaments": [
+            2
+          ],
+          "assemble_index": [
+            0
+          ]
+        },
+        {
+          "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\key_back_1.stl",
+          "count": 1,
+          "filaments": [
+            2
+          ],
+          "assemble_index": [
+            0
+          ]
+        },
+        {
+          "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\key_bot_1.stl",
+          "count": 1,
+          "filaments": [
+            2
+          ],
+          "assemble_index": [
+            0
+          ]
+        },
+        {
+          "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\key_back_2.stl",
+          "count": 1,
+          "filaments": [
+            2
+          ],
+          "assemble_index": [
+            0
+          ]
+        },
+        {
+          "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\key_bot_2.stl",
+          "count": 1,
+          "filaments": [
+            2
+          ],
+          "assemble_index": [
+            0
+          ]
+        },
+        {
+          "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\key_back_3.stl",
+          "count": 1,
+          "filaments": [
+            2
+          ],
+          "assemble_index": [
+            0
+          ]
+        },
+        {
+          "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\key_bot_3.stl",
+          "count": 1,
+          "filaments": [
+            2
+          ],
+          "assemble_index": [
+            0
+          ]
+        },
+        {
+          "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\key_back_4.stl",
+          "count": 1,
+          "filaments": [
+            2
+          ],
+          "assemble_index": [
+            0
+          ]
+        },
+        {
+          "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\key_bot_4.stl",
+          "count": 1,
+          "filaments": [
+            2
+          ],
+          "assemble_index": [
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}
