@@ -175,15 +175,15 @@ def assign_mat(obj, mat):
 PART_NAMES = [
     "mod_1_left", "mod_2_spk_l", "mod_3_spk_m", "mod_4_spk_r", "mod_5_hub",
     "drawer_body", "drawer_handle", "retractable_case", "hub_rear_plate",
-    "kb_stand_l", "kb_stand_r", "watch_dock",
-    "key_back_1", "key_back_2", "key_back_3", "key_back_4",
-    "key_bot_1", "key_bot_2", "key_bot_3", "key_bot_4",
+    "kb_stand_l", "kb_stand_r", "front_pillar_l", "front_pillar_r", "watch_dock",
+    "bridge_back_1", "bridge_back_2", "bridge_back_3", "bridge_back_4",
+    "bridge_bot_1", "bridge_bot_2", "bridge_bot_3", "bridge_bot_4",
 ]
 
 ORANGE_PARTS = {
     "drawer_handle", "retractable_case", "hub_rear_plate",
-    "key_back_1", "key_back_2", "key_back_3", "key_back_4",
-    "key_bot_1", "key_bot_2", "key_bot_3", "key_bot_4",
+    "bridge_back_1", "bridge_back_2", "bridge_back_3", "bridge_back_4",
+    "bridge_bot_1", "bridge_bot_2", "bridge_bot_3", "bridge_bot_4",
 }
 
 parts = {}
@@ -323,6 +323,9 @@ for idx, (rx0, rx1, rz0, rz1, rmat) in enumerate(rgb_segs):
     spk_objs.append(mk_box(f"dev_spk_rgb_{idx}", rx0, rx1, SPK_Y0 - 1.6, SPK_Y0 + 1.5, rz0, rz1, rmat, bevel=0.8))
 
 dev_speaker_root = make_origin_root("dev_speaker_root", spk_objs)
+# Shift soundbar to V2 bay coordinates (X_SPK: 383 -> 391 (+8 mm), Z_IN0: 8.0 -> 12.5 (+4.5 mm))
+SPK_V2_OFF = Vector((8.0, 4.0, 4.5))
+dev_speaker_root.location = SPK_V2_OFF
 
 # --- Device 2: Real Blueendless Silver-Alu Triangular Hub (calibrated from steel-ruler photo) ---
 # Exact rounded cross-section: L=119 mm, flat port face=44.0 mm (s=32..76), total sloped span=58.6 mm,
@@ -341,9 +344,9 @@ def make_calibrated_blueendless_hub():
     ang_A = math.radians(94.63)
     ang_B = math.pi - ang_C - ang_A
     R_s, R_t, R_r = 5.9, 7.2, 4.4
-    Cs = (32.00, 5.90)
-    Ct = (76.00, 7.20)
-    Cr = (80.30, 25.66)
+    Cs = (35.50, 5.90)
+    Ct = (79.50, 7.20)
+    Cr = (83.80, 25.66)
 
     # Sample smooth outer rounded-triangle contour in (s, n) -> (y, z)
     pts_sn = []
@@ -368,7 +371,7 @@ def make_calibrated_blueendless_hub():
 
     pts_yz = [sn_to_yz(s, n) for (s, n) in pts_sn]
     bm = bmesh.new()
-    x0, x1 = 640.5, 759.5  # exact 119.0 mm aluminum extrusion
+    x0, x1 = 656.5, 775.5  # exact 119.0 mm aluminum extrusion in V2 M5 (X4 = 650)
     v0 = [bm.verts.new((x0, y, z)) for (y, z) in pts_yz]
     v1 = [bm.verts.new((x1, y, z)) for (y, z) in pts_yz]
     bm.faces.new(list(reversed(v0)))
@@ -413,36 +416,33 @@ def make_sloped_quad_box(name, x0, x1, s0, s1, n0, n1, mat):
 
 hub_objs.extend(make_calibrated_blueendless_hub())
 
-# Exact Blueendless front port layout on the flush silver-alu 44.0 mm flat face (s_mid = 54.0 mm):
-# Left: 3 VERTICAL Type-C ports (grey outer bezel + black cavity + center tongue)
-for idx, xp in enumerate([660.0, 673.0, 686.0]):
-    hub_objs.append(make_sloped_quad_box(f"hub_c_rim_{idx}", xp - 2.3, xp + 2.3, 48.2, 59.8, -0.15, 0.8, MAT_HUB_RIM))
-    hub_objs.append(make_sloped_quad_box(f"hub_c_in_{idx}",  xp - 1.4, xp + 1.4, 49.6, 58.4, -0.25, 1.2, MAT_HUB_PORT))
+# Exact Blueendless front port layout on the TRUE-FLUSH silver-alu 44.0 mm flat face (V2: X4=650, s_mid=57.5 mm):
+for idx, xp in enumerate([676.0, 689.0, 702.0]):
+    hub_objs.append(make_sloped_quad_box(f"hub_c_rim_{idx}", xp - 2.3, xp + 2.3, 51.7, 63.3, -0.15, 0.8, MAT_HUB_RIM))
+    hub_objs.append(make_sloped_quad_box(f"hub_c_in_{idx}",  xp - 1.4, xp + 1.4, 53.1, 61.9, -0.25, 1.2, MAT_HUB_PORT))
 
-# Right: 4 VERTICAL USB-A 3.2 10Gbps ports (grey bezel + black cavity + signature ORANGE tongue!)
-for idx, xp in enumerate([703.5, 718.0, 732.5, 747.0]):
-    hub_objs.append(make_sloped_quad_box(f"hub_a_rim_{idx}", xp - 3.6, xp + 3.6, 46.2, 61.8, -0.15, 0.8, MAT_HUB_RIM))
-    hub_objs.append(make_sloped_quad_box(f"hub_a_in_{idx}",  xp - 2.7, xp + 2.7, 47.4, 60.6, -0.25, 1.2, MAT_HUB_PORT))
-    hub_objs.append(make_sloped_quad_box(f"hub_a_org_{idx}", xp + 0.3, xp + 2.3, 48.2, 59.8, -0.35, 1.0, MAT_HUB_ORG))
+for idx, xp in enumerate([719.5, 734.0, 748.5, 763.0]):
+    hub_objs.append(make_sloped_quad_box(f"hub_a_rim_{idx}", xp - 3.6, xp + 3.6, 49.7, 65.3, -0.15, 0.8, MAT_HUB_RIM))
+    hub_objs.append(make_sloped_quad_box(f"hub_a_in_{idx}",  xp - 2.7, xp + 2.7, 50.9, 64.1, -0.25, 1.2, MAT_HUB_PORT))
+    hub_objs.append(make_sloped_quad_box(f"hub_a_org_{idx}", xp + 0.3, xp + 2.3, 51.7, 63.3, -0.35, 1.0, MAT_HUB_ORG))
 
-# Subtle light-grey silkscreen accent bar under the ports (representing "USB3.2 10Gbps" bracket line)
-hub_objs.append(make_sloped_quad_box("hub_silk_l", 660.0, 690.0, 40.5, 41.4, -0.12, 0.3, MAT_HUB_SILK))
-hub_objs.append(make_sloped_quad_box("hub_silk_c", 693.0, 716.0, 40.2, 41.8, -0.12, 0.3, MAT_HUB_SILK))
-hub_objs.append(make_sloped_quad_box("hub_silk_r", 719.0, 747.0, 40.5, 41.4, -0.12, 0.3, MAT_HUB_SILK))
+hub_objs.append(make_sloped_quad_box("hub_silk_l", 676.0, 706.0, 44.0, 44.9, -0.12, 0.3, MAT_HUB_SILK))
+hub_objs.append(make_sloped_quad_box("hub_silk_c", 709.0, 732.0, 43.7, 45.3, -0.12, 0.3, MAT_HUB_SILK))
+hub_objs.append(make_sloped_quad_box("hub_silk_r", 735.0, 763.0, 44.0, 44.9, -0.12, 0.3, MAT_HUB_SILK))
 
-# Right-exiting braided black cable from actual endcap exit (x=759.5, y=45, z=58) -> 18 mm right channel -> rear exit!
+# Right-exiting braided black cable from actual endcap exit (x=775.5) -> right channel -> rear U-slot!
 curve_data = bpy.data.curves.new("hub_cable_curve", type="CURVE")
 curve_data.dimensions = "3D"
 curve_data.bevel_depth = 2.6
 curve_data.bevel_resolution = 8
 spline = curve_data.splines.new("POLY")
 c_pts = [
-    (758.5, 45.0, 58.0),
-    (766.5, 48.0, 56.0),
-    (770.0, 58.0, 50.0),
-    (770.0, 92.0, 38.0),
-    (766.0, 125.0, 34.0),
-    (762.0, 152.0, 32.0),
+    (774.5, 45.0, 62.0),
+    (782.5, 48.0, 60.0),
+    (786.0, 58.0, 54.0),
+    (786.0, 92.0, 42.0),
+    (782.0, 125.0, 38.0),
+    (778.0, 152.0, 36.0),
 ]
 spline.points.add(len(c_pts) - 1)
 for i, p in enumerate(c_pts):
@@ -453,17 +453,17 @@ assign_mat(cable_obj, MAT_CABLE)
 hub_objs.append(cable_obj)
 dev_hub_root = make_origin_root("dev_hub_root", hub_objs)
 
-# --- Device 3: Hagibis Retractable Type-C Cable (55 x 51 x 25 mm + sloped-aligned Type-C plug) ---
+# --- Device 3: SLOPE-ALIGNED Hagibis Retractable Type-C Cable (21.15 deg coplanar with front slope!) ---
 ret_objs = [
-    mk_box("dev_ret_box", 96.5, 121.5, 30.0, 85.0, 12.6, 63.6, MAT_RET_WHITE, bevel=4.0),
-    make_sloped_quad_box("dev_ret_plug",  103.5, 114.5, 29.0, 49.0, -3.5, 3.0, MAT_RET_WHITE),
-    make_sloped_quad_box("dev_ret_metal", 105.0, 113.0, 49.0, 55.2, -2.5, 2.0, MAT_METAL),
+    make_sloped_quad_box("dev_ret_box",   96.5, 121.5, 41.5, 92.5, 3.4, 58.4, MAT_RET_WHITE),
+    make_sloped_quad_box("dev_ret_plug", 103.5, 114.5, 49.0, 69.0, -4.5, 3.4, MAT_RET_WHITE),
+    make_sloped_quad_box("dev_ret_metal",105.0, 113.0, 69.0, 75.2, -3.2, 2.0, MAT_METAL),
 ]
 dev_ret_root = make_origin_root("dev_ret_root", ret_objs)
 
-# --- Device 4: Real LISEN W122 Qi2.2 Active-Cooled 25W Wireless Charger (Ø68 x 16 mm) deep-recessed in M5 top nest ---
+# --- Device 4: Real LISEN W122 Qi2.2 Active-Cooled 25W Wireless Charger (Ø68 x 16 mm) in V2 M5 top ---
 def make_w122_charger():
-    cx, cy, z0, h = 709.0, 78.0, 85.5, 16.0  # recessed 12.5 mm -> protrudes just 3.5 mm above M5 top (z=98)!
+    cx, cy, z0, h = 725.0, 78.0, 90.0, 16.0  # recessed 12.5 mm -> protrudes sleek 3.5 mm above V2 M5 top (z=102.5)!
     objs = [
         # Main white cylindrical body (Ø68 x 16 mm, seated 12.5 mm deep -> sleek 3.5 mm camera-bump clearance!)
         mk_cyl_z("w122_body", cx, cy, z0, z0 + h, 34.0, MAT_W122_WHITE, segs=64),
@@ -502,15 +502,16 @@ def make_w122_charger():
 # Centered at X = 383 (x = 198..568 mm), bottom front corner at (y = -5.0, z = 95.0), tilted 20 deg!
 # Highest point = 179.2 mm -> cleanly clears 190 mm monitor bottom by +10.8 mm!
 def make_tilted_keyboard():
-    th = math.radians(20.0)
+    th = math.radians(19.0)
     ct, st = math.cos(th), math.sin(th)
-    y_fb, z_fb = -5.0, 95.0
+    y_fb, z_fb = -5.0, 99.5
+    DX = 8.0  # V2 soundbar/keyboard center shifted from 383 to 391 (+8 mm)
 
     def mk_kb_box(name, x0, x1, s0, s1, n0, n1, mat):
         bm = bmesh.new()
         corners = []
         for nv in (n0, n1):
-            for xv in (x0, x1):
+            for xv in (x0 + DX, x1 + DX):
                 for sv in (s0, s1):
                     y = y_fb + sv * ct - nv * st
                     z = z_fb + sv * st + nv * ct
@@ -577,7 +578,7 @@ def make_tilted_keyboard():
 
 # --- Device 6: Zokd PGBC01 Apple Watch Wireless Charger (Ø27.6 x 5.9 mm aluminum disc + braided rear cable) ---
 def make_watch_charger():
-    cx, cy, z0, h = 38.0, 84.0, 94.4, 5.9  # seated 5.4 mm deep -> protrudes sleek 0.5 mm above watch_dock (z=99.8)!
+    cx, cy, z0, h = 38.0, 86.0, 98.9, 5.9  # seated 5.4 mm deep -> protrudes sleek 0.5 mm above V2 watch_dock (z=104.3)!
     objs = [
         # Outer silver-aluminum ring body (Ø27.6 x 5.9 mm)
         mk_cyl_z("zokd_alu_body", cx, cy, z0, z0 + h, 13.8, MAT_HUB_ALU, segs=48),
@@ -670,7 +671,7 @@ def reset_all_hidden():
         assign_mat(o, MAT_ORANGE if o.name in ORANGE_PARTS else MAT_WHITE)
     for o in ALL_DEVICE_OBJS + hero_env:
         set_vis(o, False)
-    dev_speaker_root.location = (0.0, 0.0, 0.0)
+    dev_speaker_root.location = SPK_V2_OFF.copy()
     dev_hub_root.location = (0.0, 0.0, 0.0)
     dev_ret_root.location = (0.0, 0.0, 0.0)
 
@@ -816,8 +817,10 @@ CATALOG = [
     ("P06", ["drawer_body", "drawer_handle"],     -34.0, 29.0),
     ("P07", ["retractable_case"],                 -34.0, 23.0),
     ("P08", ["hub_rear_plate"],                   142.0, 26.0),
-    ("P09", ["key_back_1"],                       150.0, 28.0),
-    ("P10", ["key_bot_1"],                        -34.0, 34.0),
+    ("P09", ["bridge_back_1"],                    150.0, 28.0),
+    ("P10", ["bridge_bot_1"],                     -34.0, 34.0),
+    ("P11", ["kb_stand_l", "front_pillar_l"],     -38.0, 22.0),
+    ("P12", ["watch_dock"],                       -34.0, 38.0),
 ]
 
 for code, pnames, az, el in CATALOG:
@@ -877,8 +880,8 @@ def set_step_scene(ref_names, new_teal_names, new_orange_names, offsets=None, sh
 vis = set_step_scene(
     ref_names=["mod_1_left"],
     new_teal_names=["mod_2_spk_l"],
-    new_orange_names=["key_back_1", "key_bot_1"],
-    offsets={"mod_2_spk_l": (12, 0, 0), "key_back_1": (6, 30, 0), "key_bot_1": (6, -34, 0)},
+    new_orange_names=["bridge_back_1", "bridge_bot_1"],
+    offsets={"mod_2_spk_l": (12, 0, 0), "bridge_back_1": (6, 30, 0), "bridge_bot_1": (6, -34, 0)},
 )
 frame_camera(vis, azim_deg=148.0, elev_deg=26.0, res_x=1100, res_y=720, pad=1.24, lens=65.0)
 render_to("step_01.png", transparent=True)
@@ -886,8 +889,8 @@ annotations["step_01"] = {
     "labels": [
         {"code": "P01", "pt": proj_pt(part_center(parts["mod_1_left"])), "offset": [0.10, -0.22]},
         {"code": "P02", "pt": proj_pt(part_center(parts["mod_2_spk_l"])), "offset": [-0.10, -0.22]},
-        {"code": "P09", "pt": proj_pt(part_center(parts["key_back_1"])), "offset": [0.06, 0.16]},
-        {"code": "P10", "pt": proj_pt(part_center(parts["key_bot_1"])),  "offset": [-0.08, 0.16]},
+        {"code": "P09", "pt": proj_pt(part_center(parts["bridge_back_1"])), "offset": [0.06, 0.16]},
+        {"code": "P10", "pt": proj_pt(part_center(parts["bridge_bot_1"])),  "offset": [-0.08, 0.16]},
     ],
     "arrows": [
         {"from": proj_pt((138, 178, 66)), "to": proj_pt((135, 144, 66))},
@@ -897,16 +900,16 @@ annotations["step_01"] = {
 
 # STEP 02: Join P03 & P04 with P09 x2 & P10 x2 — REAR VIEW
 vis = set_step_scene(
-    ref_names=["mod_1_left", "mod_2_spk_l", "key_back_1", "key_bot_1"],
+    ref_names=["mod_1_left", "mod_2_spk_l", "bridge_back_1", "bridge_bot_1"],
     new_teal_names=["mod_3_spk_m", "mod_4_spk_r"],
-    new_orange_names=["key_back_2", "key_back_3", "key_bot_2", "key_bot_3"],
+    new_orange_names=["bridge_back_2", "bridge_back_3", "bridge_bot_2", "bridge_bot_3"],
     offsets={
         "mod_3_spk_m": (10, 0, 0),
         "mod_4_spk_r": (20, 0, 0),
-        "key_back_2": (5, 34, 0),
-        "key_back_3": (15, 34, 0),
-        "key_bot_2": (5, -28, 0),
-        "key_bot_3": (15, -28, 0),
+        "bridge_back_2": (5, 34, 0),
+        "bridge_back_3": (15, 34, 0),
+        "bridge_bot_2": (5, -28, 0),
+        "bridge_bot_3": (15, -28, 0),
     },
 )
 frame_camera(vis, azim_deg=152.0, elev_deg=25.0, res_x=1100, res_y=720, pad=1.22, lens=68.0)
@@ -915,8 +918,8 @@ annotations["step_02"] = {
     "labels": [
         {"code": "P03", "pt": proj_pt(part_center(parts["mod_3_spk_m"])), "offset": [0.00, -0.22]},
         {"code": "P04", "pt": proj_pt(part_center(parts["mod_4_spk_r"])), "offset": [-0.06, -0.20]},
-        {"code": "P09", "pt": proj_pt(part_center(parts["key_back_2"])),  "offset": [0.08, 0.17]},
-        {"code": "P10", "pt": proj_pt(part_center(parts["key_bot_3"])),   "offset": [-0.08, 0.15]},
+        {"code": "P09", "pt": proj_pt(part_center(parts["bridge_back_2"])),  "offset": [0.08, 0.17]},
+        {"code": "P10", "pt": proj_pt(part_center(parts["bridge_bot_3"])),   "offset": [-0.08, 0.15]},
     ],
     "arrows": [
         {"from": proj_pt((305, 184, 66)), "to": proj_pt((302, 146, 66))},
@@ -927,17 +930,17 @@ annotations["step_02"] = {
 # STEP 03: Join P05 (mod_5_hub) with P10 (front-bottom dovetail) — FRONT RIGHT VIEW
 vis = set_step_scene(
     ref_names=["mod_1_left", "mod_2_spk_l", "mod_3_spk_m", "mod_4_spk_r",
-               "key_back_1", "key_back_2", "key_back_3", "key_bot_1", "key_bot_2", "key_bot_3"],
+               "bridge_back_1", "bridge_back_2", "bridge_back_3", "bridge_bot_1", "bridge_bot_2", "bridge_bot_3"],
     new_teal_names=["mod_5_hub"],
-    new_orange_names=["key_bot_4"],
-    offsets={"mod_5_hub": (16, 0, 0), "key_bot_4": (8, -32, 0)},
+    new_orange_names=["bridge_bot_4"],
+    offsets={"mod_5_hub": (16, 0, 0), "bridge_bot_4": (8, -32, 0)},
 )
 frame_camera(vis, azim_deg=-26.0, elev_deg=24.0, res_x=1100, res_y=720, pad=1.20, lens=68.0)
 render_to("step_03.png", transparent=True)
 annotations["step_03"] = {
     "labels": [
         {"code": "P05", "pt": proj_pt(part_center(parts["mod_5_hub"])), "offset": [0.06, -0.22]},
-        {"code": "P10", "pt": proj_pt(part_center(parts["key_bot_4"])), "offset": [-0.04, 0.16]},
+        {"code": "P10", "pt": proj_pt(part_center(parts["bridge_bot_4"])), "offset": [-0.04, 0.16]},
     ],
     "arrows": [
         {"from": proj_pt((642, -32, 4)), "to": proj_pt((636, 4, 4))},
@@ -946,7 +949,7 @@ annotations["step_03"] = {
 
 # STEP 04: Slide in P06 (drawer_body + drawer_handle) — FRONT LEFT DETAIL VIEW
 vis = set_step_scene(
-    ref_names=["mod_1_left", "mod_2_spk_l", "key_back_1", "key_bot_1"],
+    ref_names=["mod_1_left", "mod_2_spk_l", "bridge_back_1", "bridge_bot_1"],
     new_teal_names=["drawer_body"],
     new_orange_names=["drawer_handle"],
     offsets={"drawer_body": (0, -76, 0), "drawer_handle": (0, -76, 0)},
@@ -965,7 +968,7 @@ annotations["step_04"] = {
 
 # STEP 05: Load Hagibis cable into P07 (retractable_case) and slide into M1 — FRONT LEFT DETAIL VIEW
 vis = set_step_scene(
-    ref_names=["mod_1_left", "mod_2_spk_l", "drawer_body", "drawer_handle", "key_back_1", "key_bot_1"],
+    ref_names=["mod_1_left", "mod_2_spk_l", "drawer_body", "drawer_handle", "bridge_back_1", "bridge_bot_1"],
     new_teal_names=[],
     new_orange_names=["retractable_case"],
     offsets={"retractable_case": (0, -68, 0)},
@@ -989,13 +992,13 @@ annotations["step_05"] = {
 vis = set_step_scene(
     ref_names=["mod_1_left", "mod_2_spk_l", "mod_3_spk_m", "mod_4_spk_r", "mod_5_hub",
                "drawer_body", "drawer_handle", "retractable_case",
-               "key_back_1", "key_back_2", "key_back_3",
-               "key_bot_1", "key_bot_2", "key_bot_3", "key_bot_4"],
+               "bridge_back_1", "bridge_back_2", "bridge_back_3",
+               "bridge_bot_1", "bridge_bot_2", "bridge_bot_3", "bridge_bot_4"],
     new_teal_names=[],
     new_orange_names=[],
     show_devices=["speaker", "retract"],
 )
-dev_speaker_root.location = (0.0, -96.0, 0.0)
+dev_speaker_root.location = SPK_V2_OFF + Vector((0.0, -96.0, 0.0))
 frame_camera(vis, azim_deg=-22.0, elev_deg=24.0, res_x=1100, res_y=720, pad=1.18, lens=68.0)
 render_to("step_06.png", transparent=True)
 annotations["step_06"] = {
@@ -1010,10 +1013,10 @@ annotations["step_06"] = {
 
 # STEP 07: Rear-load Triangular Hub flush into P05, clamp with P08 (hub_rear_plate) & lock with P09 — REAR VIEW
 vis = set_step_scene(
-    ref_names=["mod_4_spk_r", "mod_5_hub", "key_bot_4"],
+    ref_names=["mod_4_spk_r", "mod_5_hub", "bridge_bot_4"],
     new_teal_names=[],
-    new_orange_names=["hub_rear_plate", "key_back_4"],
-    offsets={"hub_rear_plate": (0, 68, 0), "key_back_4": (0, 96, 0)},
+    new_orange_names=["hub_rear_plate", "bridge_back_4"],
+    offsets={"hub_rear_plate": (0, 68, 0), "bridge_back_4": (0, 96, 0)},
     show_devices=["hub"],
 )
 dev_hub_root.location = (0.0, 28.0, 0.0)
@@ -1022,7 +1025,7 @@ render_to("step_07.png", transparent=True)
 annotations["step_07"] = {
     "labels": [
         {"code": "P08", "pt": proj_pt(part_center(parts["hub_rear_plate"])), "offset": [-0.10, 0.18]},
-        {"code": "P09", "pt": proj_pt(part_center(parts["key_back_4"])),     "offset": [0.10, -0.18]},
+        {"code": "P09", "pt": proj_pt(part_center(parts["bridge_back_4"])),     "offset": [0.10, -0.18]},
         {"code": "分线器", "pt": proj_pt((700.0, 68.0, 52.0)),               "offset": [-0.08, -0.22]},
     ],
     "arrows": [

@@ -87,6 +87,26 @@
           ]
         },
         {
+          "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\front_pillar_l.stl",
+          "count": 1,
+          "filaments": [
+            1
+          ],
+          "assemble_index": [
+            0
+          ]
+        },
+        {
+          "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\front_pillar_r.stl",
+          "count": 1,
+          "filaments": [
+            1
+          ],
+          "assemble_index": [
+            0
+          ]
+        },
+        {
           "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\watch_dock.stl",
           "count": 1,
           "filaments": [
@@ -109,7 +129,7 @@
             1
           ],
           "assemble_index": [
-            9
+            11
           ]
         },
         {
@@ -119,7 +139,7 @@
             2
           ],
           "assemble_index": [
-            9
+            11
           ]
         }
       ]
@@ -149,7 +169,7 @@
           ]
         },
         {
-          "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\key_back_1.stl",
+          "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\bridge_back_1.stl",
           "count": 1,
           "filaments": [
             2
@@ -159,7 +179,7 @@
           ]
         },
         {
-          "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\key_bot_1.stl",
+          "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\bridge_back_2.stl",
           "count": 1,
           "filaments": [
             2
@@ -169,7 +189,7 @@
           ]
         },
         {
-          "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\key_back_2.stl",
+          "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\bridge_back_3.stl",
           "count": 1,
           "filaments": [
             2
@@ -179,7 +199,7 @@
           ]
         },
         {
-          "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\key_bot_2.stl",
+          "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\bridge_back_4.stl",
           "count": 1,
           "filaments": [
             2
@@ -189,7 +209,7 @@
           ]
         },
         {
-          "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\key_back_3.stl",
+          "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\bridge_bot_1.stl",
           "count": 1,
           "filaments": [
             2
@@ -199,7 +219,7 @@
           ]
         },
         {
-          "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\key_bot_3.stl",
+          "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\bridge_bot_2.stl",
           "count": 1,
           "filaments": [
             2
@@ -209,7 +229,7 @@
           ]
         },
         {
-          "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\key_back_4.stl",
+          "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\bridge_bot_3.stl",
           "count": 1,
           "filaments": [
             2
@@ -219,7 +239,7 @@
           ]
         },
         {
-          "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\key_bot_4.stl",
+          "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\bridge_bot_4.stl",
           "count": 1,
           "filaments": [
             2

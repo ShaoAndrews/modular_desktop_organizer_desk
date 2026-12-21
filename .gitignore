@@ -7,6 +7,10 @@ slice/*.gcode.3mf
 ref_pages/
 guide_assets/hub_endcap_verify*.png
 guide_assets/hub_endcap_fitted.png
+guide_assets/video_frames/
+guide_assets/guide_page_*.png
+guide_assets/bot_bridge_closeup.png
+model_v1_backup.py
 
 # Python / OS noise
 __pycache__/

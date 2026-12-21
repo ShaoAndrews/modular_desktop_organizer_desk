@@ -145,12 +145,12 @@
         "free": 0.35
       }
     },
-    "mesh_bytes": 113584,
-    "objects_joined": 20,
+    "mesh_bytes": 831284,
+    "objects_joined": 22,
     "size_mm": [
-      784.0,
-      152.48674488067627,
-      146.3030242919922
+      800.0,
+      156.9855442047119,
+      148.33522033691406
     ],
     "non_manifold_edges": 0,
     "parts": [
@@ -166,12 +166,12 @@
         "settings": {},
         "name": "mod_1_left",
         "non_manifold_edges": 0,
-        "vertices": 118,
+        "vertices": 536,
         "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\mod_1_left.stl",
         "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\mod_1_left.stl",
         "print_size_mm": [
           132.0,
-          98.00000762939453,
+          102.50000762939453,
           138.0
         ],
         "filament": 1,
@@ -189,12 +189,12 @@
         "settings": {},
         "name": "mod_5_hub",
         "non_manifold_edges": 0,
-        "vertices": 212,
+        "vertices": 749,
         "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\mod_5_hub.stl",
         "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\mod_5_hub.stl",
         "print_size_mm": [
           150.0,
-          141.19296264648438,
+          145.38980102539062,
           128.702880859375
         ],
         "filament": 1,
@@ -212,12 +212,12 @@
         "settings": {},
         "name": "mod_2_spk_l",
         "non_manifold_edges": 0,
-        "vertices": 102,
+        "vertices": 776,
         "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\mod_2_spk_l.stl",
         "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\mod_2_spk_l.stl",
         "print_size_mm": [
-          168.0,
-          98.00000762939453,
+          176.0,
+          102.50000762939453,
           138.0
         ],
         "filament": 1,
@@ -235,12 +235,12 @@
         "settings": {},
         "name": "mod_3_spk_m",
         "non_manifold_edges": 0,
-        "vertices": 144,
+        "vertices": 530,
         "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\mod_3_spk_m.stl",
         "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\mod_3_spk_m.stl",
         "print_size_mm": [
           166.0,
-          98.00000762939453,
+          102.50000762939453,
           138.0
         ],
         "filament": 1,
@@ -258,12 +258,12 @@
         "settings": {},
         "name": "mod_4_spk_r",
         "non_manifold_edges": 0,
-        "vertices": 110,
+        "vertices": 783,
         "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\mod_4_spk_r.stl",
         "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\mod_4_spk_r.stl",
         "print_size_mm": [
-          168.0,
-          98.00000762939453,
+          176.0,
+          102.50000762939453,
           138.0
         ],
         "filament": 1,
@@ -281,12 +281,12 @@
         "settings": {},
         "name": "kb_stand_l",
         "non_manifold_edges": 0,
-        "vertices": 30,
+        "vertices": 331,
         "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\kb_stand_l.stl",
         "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\kb_stand_l.stl",
         "print_size_mm": [
-          59.590972900390625,
-          152.44063568115234,
+          57.55445098876953,
+          153.11334228515625,
           60.0
         ],
         "filament": 1,
@@ -304,16 +304,62 @@
         "settings": {},
         "name": "kb_stand_r",
         "non_manifold_edges": 0,
-        "vertices": 30,
+        "vertices": 331,
         "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\kb_stand_r.stl",
         "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\kb_stand_r.stl",
         "print_size_mm": [
-          59.590980529785156,
-          152.44063568115234,
+          57.55445861816406,
+          153.11334228515625,
           60.0
         ],
         "filament": 1,
         "object": "kb_stand_r"
+      },
+      {
+        "color": "white",
+        "group": "front_pillar_l",
+        "rotate": [
+          0.0,
+          90.0,
+          0.0
+        ],
+        "plate": 3,
+        "settings": {},
+        "name": "front_pillar_l",
+        "non_manifold_edges": 0,
+        "vertices": 220,
+        "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\front_pillar_l.stl",
+        "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\front_pillar_l.stl",
+        "print_size_mm": [
+          86.30000305175781,
+          22.0,
+          14.0
+        ],
+        "filament": 1,
+        "object": "front_pillar_l"
+      },
+      {
+        "color": "white",
+        "group": "front_pillar_r",
+        "rotate": [
+          0.0,
+          90.0,
+          0.0
+        ],
+        "plate": 3,
+        "settings": {},
+        "name": "front_pillar_r",
+        "non_manifold_edges": 0,
+        "vertices": 220,
+        "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\front_pillar_r.stl",
+        "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\front_pillar_r.stl",
+        "print_size_mm": [
+          86.29999923706055,
+          22.0,
+          14.0
+        ],
+        "filament": 1,
+        "object": "front_pillar_r"
       },
       {
         "color": "white",
@@ -327,12 +373,12 @@
         "settings": {},
         "name": "watch_dock",
         "non_manifold_edges": 0,
-        "vertices": 122,
+        "vertices": 367,
         "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\watch_dock.stl",
         "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\watch_dock.stl",
         "print_size_mm": [
           59.49238967895508,
-          91.74619674682617,
+          89.74619674682617,
           7.100006103515625
         ],
         "filament": 1,
@@ -350,12 +396,12 @@
         "settings": {},
         "name": "drawer_body",
         "non_manifold_edges": 0,
-        "vertices": 69,
+        "vertices": 70,
         "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\drawer_body.stl",
         "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\drawer_body.stl",
         "print_size_mm": [
           81.60000228881836,
-          120.8274154663086,
+          119.08636093139648,
           47.599998474121094
         ],
         "filament": 1,
@@ -378,7 +424,7 @@
         "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\drawer_handle.stl",
         "print_size_mm": [
           36.0,
-          19.755908966064453,
+          19.75591278076172,
           11.000000953674316
         ],
         "filament": 2,
@@ -396,13 +442,13 @@
         "settings": {},
         "name": "retractable_case",
         "non_manifold_edges": 0,
-        "vertices": 32,
+        "vertices": 260,
         "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\retractable_case.stl",
         "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\retractable_case.stl",
         "print_size_mm": [
           33.600006103515625,
-          108.87631225585938,
-          84.70834350585938
+          121.88765716552734,
+          118.33797454833984
         ],
         "filament": 2,
         "object": "retractable_case"
@@ -419,200 +465,200 @@
         "settings": {},
         "name": "hub_rear_plate",
         "non_manifold_edges": 0,
-        "vertices": 62,
+        "vertices": 577,
         "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\hub_rear_plate.stl",
         "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\hub_rear_plate.stl",
         "print_size_mm": [
-          150.0,
+          149.79998779296875,
           81.60000228881836,
-          94.5
+          98.19999694824219
         ],
         "filament": 2,
         "object": "hub_rear_plate"
       },
       {
         "color": "#FF6A1A",
-        "group": "key_back_1",
+        "group": "bridge_back_1",
         "rotate": [
-          -90.0,
+          90.0,
           0.0,
           0.0
         ],
         "plate": 5,
         "settings": {},
-        "name": "key_back_1",
+        "name": "bridge_back_1",
         "non_manifold_edges": 0,
-        "vertices": 12,
-        "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\key_back_1.stl",
-        "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\key_back_1.stl",
+        "vertices": 396,
+        "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\bridge_back_1.stl",
+        "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\bridge_back_1.stl",
         "print_size_mm": [
-          23.79999542236328,
-          17.743846893310547,
-          6.0
+          36.0,
+          56.00000190734863,
+          4.5
         ],
         "filament": 2,
-        "object": "key_back_1"
+        "object": "bridge_back_1"
       },
       {
         "color": "#FF6A1A",
-        "group": "key_bot_1",
+        "group": "bridge_back_2",
         "rotate": [
-          0.0,
+          90.0,
           0.0,
           0.0
         ],
         "plate": 5,
         "settings": {},
-        "name": "key_bot_1",
+        "name": "bridge_back_2",
         "non_manifold_edges": 0,
-        "vertices": 8,
-        "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\key_bot_1.stl",
-        "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\key_bot_1.stl",
+        "vertices": 396,
+        "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\bridge_back_2.stl",
+        "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\bridge_back_2.stl",
         "print_size_mm": [
-          24.593833923339844,
-          23.899999618530273,
-          5.099999904632568
+          36.0,
+          56.00000190734863,
+          4.5
         ],
         "filament": 2,
-        "object": "key_bot_1"
+        "object": "bridge_back_2"
       },
       {
         "color": "#FF6A1A",
-        "group": "key_back_2",
+        "group": "bridge_back_3",
         "rotate": [
-          -90.0,
+          90.0,
           0.0,
           0.0
         ],
         "plate": 5,
         "settings": {},
-        "name": "key_back_2",
+        "name": "bridge_back_3",
         "non_manifold_edges": 0,
-        "vertices": 12,
-        "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\key_back_2.stl",
-        "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\key_back_2.stl",
+        "vertices": 396,
+        "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\bridge_back_3.stl",
+        "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\bridge_back_3.stl",
         "print_size_mm": [
-          23.79998779296875,
-          17.743846893310547,
-          6.0
+          36.0,
+          56.00000190734863,
+          4.5
         ],
         "filament": 2,
-        "object": "key_back_2"
+        "object": "bridge_back_3"
       },
       {
         "color": "#FF6A1A",
-        "group": "key_bot_2",
+        "group": "bridge_back_4",
         "rotate": [
-          0.0,
+          90.0,
           0.0,
           0.0
         ],
         "plate": 5,
         "settings": {},
-        "name": "key_bot_2",
+        "name": "bridge_back_4",
         "non_manifold_edges": 0,
-        "vertices": 8,
-        "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\key_bot_2.stl",
-        "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\key_bot_2.stl",
+        "vertices": 396,
+        "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\bridge_back_4.stl",
+        "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\bridge_back_4.stl",
         "print_size_mm": [
-          24.59381103515625,
-          23.899999618530273,
-          5.099999904632568
+          36.0,
+          56.00000190734863,
+          4.5
         ],
         "filament": 2,
-        "object": "key_bot_2"
+        "object": "bridge_back_4"
       },
       {
         "color": "#FF6A1A",
-        "group": "key_back_3",
+        "group": "bridge_bot_1",
         "rotate": [
-          -90.0,
+          180.0,
           0.0,
           0.0
         ],
         "plate": 5,
         "settings": {},
-        "name": "key_back_3",
+        "name": "bridge_bot_1",
         "non_manifold_edges": 0,
-        "vertices": 12,
-        "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\key_back_3.stl",
-        "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\key_back_3.stl",
+        "vertices": 200,
+        "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\bridge_bot_1.stl",
+        "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\bridge_bot_1.stl",
         "print_size_mm": [
-          23.79998779296875,
-          17.743846893310547,
-          6.0
+          35.600006103515625,
+          21.799999237060547,
+          3.800001859664917
         ],
         "filament": 2,
-        "object": "key_back_3"
+        "object": "bridge_bot_1"
       },
       {
         "color": "#FF6A1A",
-        "group": "key_bot_3",
+        "group": "bridge_bot_2",
         "rotate": [
-          0.0,
+          180.0,
           0.0,
           0.0
         ],
         "plate": 5,
         "settings": {},
-        "name": "key_bot_3",
+        "name": "bridge_bot_2",
         "non_manifold_edges": 0,
-        "vertices": 8,
-        "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\key_bot_3.stl",
-        "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\key_bot_3.stl",
+        "vertices": 200,
+        "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\bridge_bot_2.stl",
+        "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\bridge_bot_2.stl",
         "print_size_mm": [
-          24.59381103515625,
-          23.899999618530273,
-          5.099999904632568
+          35.5999755859375,
+          21.799999237060547,
+          3.800001859664917
         ],
         "filament": 2,
-        "object": "key_bot_3"
+        "object": "bridge_bot_2"
       },
       {
         "color": "#FF6A1A",
-        "group": "key_back_4",
+        "group": "bridge_bot_3",
         "rotate": [
-          -90.0,
+          180.0,
           0.0,
           0.0
         ],
         "plate": 5,
         "settings": {},
-        "name": "key_back_4",
+        "name": "bridge_bot_3",
         "non_manifold_edges": 0,
-        "vertices": 12,
-        "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\key_back_4.stl",
-        "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\key_back_4.stl",
+        "vertices": 200,
+        "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\bridge_bot_3.stl",
+        "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\bridge_bot_3.stl",
         "print_size_mm": [
-          23.800048828125,
-          17.743846893310547,
-          6.0
+          35.5999755859375,
+          21.799999237060547,
+          3.800001859664917
         ],
         "filament": 2,
-        "object": "key_back_4"
+        "object": "bridge_bot_3"
       },
       {
         "color": "#FF6A1A",
-        "group": "key_bot_4",
+        "group": "bridge_bot_4",
         "rotate": [
-          0.0,
+          180.0,
           0.0,
           0.0
         ],
         "plate": 5,
         "settings": {},
-        "name": "key_bot_4",
+        "name": "bridge_bot_4",
         "non_manifold_edges": 0,
-        "vertices": 8,
-        "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\key_bot_4.stl",
-        "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\key_bot_4.stl",
+        "vertices": 200,
+        "assembly_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\assembly\\bridge_bot_4.stl",
+        "print_stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\parts\\bridge_bot_4.stl",
         "print_size_mm": [
-          24.5938720703125,
-          23.899999618530273,
-          5.099999904632568
+          35.5999755859375,
+          21.799999237060547,
+          3.800001859664917
         ],
         "filament": 2,
-        "object": "key_bot_4"
+        "object": "bridge_bot_4"
       }
     ],
     "objects": [
@@ -625,7 +671,7 @@
         "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\mod_1_left.stl",
         "size_mm": [
           132.0,
-          98.00000762939453,
+          102.50000762939453,
           138.0
         ],
         "fused": "single"
@@ -639,7 +685,7 @@
         "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\mod_5_hub.stl",
         "size_mm": [
           150.0,
-          141.19296264648438,
+          145.38980102539062,
           128.702880859375
         ],
         "fused": "single"
@@ -652,8 +698,8 @@
         "plate": 2,
         "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\mod_2_spk_l.stl",
         "size_mm": [
-          168.0,
-          98.00000762939453,
+          176.0,
+          102.50000762939453,
           138.0
         ],
         "fused": "single"
@@ -667,7 +713,7 @@
         "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\mod_3_spk_m.stl",
         "size_mm": [
           166.0,
-          98.00000762939453,
+          102.50000762939453,
           138.0
         ],
         "fused": "single"
@@ -680,8 +726,8 @@
         "plate": 3,
         "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\mod_4_spk_r.stl",
         "size_mm": [
-          168.0,
-          98.00000762939453,
+          176.0,
+          102.50000762939453,
           138.0
         ],
         "fused": "single"
@@ -694,8 +740,8 @@
         "plate": 3,
         "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\kb_stand_l.stl",
         "size_mm": [
-          59.590972900390625,
-          152.44063568115234,
+          57.55445098876953,
+          153.11334228515625,
           60.0
         ],
         "fused": "single"
@@ -708,9 +754,37 @@
         "plate": 3,
         "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\kb_stand_r.stl",
         "size_mm": [
-          59.590980529785156,
-          152.44063568115234,
+          57.55445861816406,
+          153.11334228515625,
           60.0
+        ],
+        "fused": "single"
+      },
+      {
+        "name": "front_pillar_l",
+        "parts": [
+          "front_pillar_l"
+        ],
+        "plate": 3,
+        "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\front_pillar_l.stl",
+        "size_mm": [
+          86.30000305175781,
+          22.0,
+          14.0
+        ],
+        "fused": "single"
+      },
+      {
+        "name": "front_pillar_r",
+        "parts": [
+          "front_pillar_r"
+        ],
+        "plate": 3,
+        "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\front_pillar_r.stl",
+        "size_mm": [
+          86.29999923706055,
+          22.0,
+          14.0
         ],
         "fused": "single"
       },
@@ -723,7 +797,7 @@
         "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\watch_dock.stl",
         "size_mm": [
           59.49238967895508,
-          91.74619674682617,
+          89.74619674682617,
           7.100006103515625
         ],
         "fused": "single"
@@ -738,7 +812,7 @@
         "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\drawer_body.stl",
         "size_mm": [
           81.60000228881836,
-          133.8274154663086,
+          132.08636474609375,
           47.599998474121094
         ],
         "fused": "union"
@@ -752,8 +826,8 @@
         "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\retractable_case.stl",
         "size_mm": [
           33.600006103515625,
-          108.87631225585938,
-          84.70834350585938
+          121.88765716552734,
+          118.33797454833984
         ],
         "fused": "single"
       },
@@ -765,121 +839,121 @@
         "plate": 5,
         "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\hub_rear_plate.stl",
         "size_mm": [
-          150.0,
+          149.79998779296875,
           81.60000228881836,
-          94.5
+          98.19999694824219
         ],
         "fused": "single"
       },
       {
-        "name": "key_back_1",
+        "name": "bridge_back_1",
         "parts": [
-          "key_back_1"
+          "bridge_back_1"
         ],
         "plate": 5,
-        "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\key_back_1.stl",
+        "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\bridge_back_1.stl",
         "size_mm": [
-          23.79999542236328,
-          17.743846893310547,
-          6.0
+          36.0,
+          56.00000190734863,
+          4.5
         ],
         "fused": "single"
       },
       {
-        "name": "key_bot_1",
+        "name": "bridge_back_2",
         "parts": [
-          "key_bot_1"
+          "bridge_back_2"
         ],
         "plate": 5,
-        "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\key_bot_1.stl",
+        "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\bridge_back_2.stl",
         "size_mm": [
-          24.593833923339844,
-          23.899999618530273,
-          5.099999904632568
+          36.0,
+          56.00000190734863,
+          4.5
         ],
         "fused": "single"
       },
       {
-        "name": "key_back_2",
+        "name": "bridge_back_3",
         "parts": [
-          "key_back_2"
+          "bridge_back_3"
         ],
         "plate": 5,
-        "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\key_back_2.stl",
+        "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\bridge_back_3.stl",
         "size_mm": [
-          23.79998779296875,
-          17.743846893310547,
-          6.0
+          36.0,
+          56.00000190734863,
+          4.5
         ],
         "fused": "single"
       },
       {
-        "name": "key_bot_2",
+        "name": "bridge_back_4",
         "parts": [
-          "key_bot_2"
+          "bridge_back_4"
         ],
         "plate": 5,
-        "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\key_bot_2.stl",
+        "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\bridge_back_4.stl",
         "size_mm": [
-          24.59381103515625,
-          23.899999618530273,
-          5.099999904632568
+          36.0,
+          56.00000190734863,
+          4.5
         ],
         "fused": "single"
       },
       {
-        "name": "key_back_3",
+        "name": "bridge_bot_1",
         "parts": [
-          "key_back_3"
+          "bridge_bot_1"
         ],
         "plate": 5,
-        "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\key_back_3.stl",
+        "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\bridge_bot_1.stl",
         "size_mm": [
-          23.79998779296875,
-          17.743846893310547,
-          6.0
+          35.600006103515625,
+          21.799999237060547,
+          3.800001859664917
         ],
         "fused": "single"
       },
       {
-        "name": "key_bot_3",
+        "name": "bridge_bot_2",
         "parts": [
-          "key_bot_3"
+          "bridge_bot_2"
         ],
         "plate": 5,
-        "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\key_bot_3.stl",
+        "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\bridge_bot_2.stl",
         "size_mm": [
-          24.59381103515625,
-          23.899999618530273,
-          5.099999904632568
+          35.5999755859375,
+          21.799999237060547,
+          3.800001859664917
         ],
         "fused": "single"
       },
       {
-        "name": "key_back_4",
+        "name": "bridge_bot_3",
         "parts": [
-          "key_back_4"
+          "bridge_bot_3"
         ],
         "plate": 5,
-        "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\key_back_4.stl",
+        "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\bridge_bot_3.stl",
         "size_mm": [
-          23.800048828125,
-          17.743846893310547,
-          6.0
+          35.5999755859375,
+          21.799999237060547,
+          3.800001859664917
         ],
         "fused": "single"
       },
       {
-        "name": "key_bot_4",
+        "name": "bridge_bot_4",
         "parts": [
-          "key_bot_4"
+          "bridge_bot_4"
         ],
         "plate": 5,
-        "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\key_bot_4.stl",
+        "stl": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\mesh\\objects\\bridge_bot_4.stl",
         "size_mm": [
-          24.5938720703125,
-          23.899999618530273,
-          5.099999904632568
+          35.5999755859375,
+          21.799999237060547,
+          3.800001859664917
         ],
         "fused": "single"
       }
@@ -889,7 +963,7 @@
         "a": "mod_1_left",
         "b": "mod_2_spk_l",
         "contact": true,
-        "clearance_mm": 0.5,
+        "clearance_mm": null,
         "interference_mm": 0.0,
         "declared": null,
         "verdict": "clear"
@@ -932,35 +1006,17 @@
       },
       {
         "a": "mod_1_left",
-        "b": "key_back_1",
+        "b": "bridge_back_1",
         "contact": false,
-        "clearance_mm": 0.1,
+        "clearance_mm": 0.2,
         "interference_mm": 0.0,
-        "declared": "snug",
+        "declared": "slide",
         "verdict": "ok"
       },
       {
         "a": "mod_1_left",
-        "b": "key_bot_1",
+        "b": "bridge_bot_1",
         "contact": false,
-        "clearance_mm": 0.1,
-        "interference_mm": 0.0,
-        "declared": "snug",
-        "verdict": "ok"
-      },
-      {
-        "a": "mod_5_hub",
-        "b": "mod_4_spk_r",
-        "contact": true,
-        "clearance_mm": 1.185,
-        "interference_mm": 0.0,
-        "declared": null,
-        "verdict": "clear"
-      },
-      {
-        "a": "mod_5_hub",
-        "b": "hub_rear_plate",
-        "contact": true,
         "clearance_mm": 0.2,
         "interference_mm": 0.0,
         "declared": "slide",
@@ -968,20 +1024,29 @@
       },
       {
         "a": "mod_5_hub",
-        "b": "key_back_4",
+        "b": "mod_4_spk_r",
         "contact": true,
-        "clearance_mm": null,
+        "clearance_mm": 0.897,
         "interference_mm": 0.0,
         "declared": null,
         "verdict": "clear"
       },
       {
         "a": "mod_5_hub",
-        "b": "key_bot_4",
+        "b": "hub_rear_plate",
         "contact": false,
-        "clearance_mm": 0.1,
+        "clearance_mm": 0.2,
         "interference_mm": 0.0,
-        "declared": "snug",
+        "declared": "slide",
+        "verdict": "ok"
+      },
+      {
+        "a": "mod_5_hub",
+        "b": "bridge_bot_4",
+        "contact": false,
+        "clearance_mm": 0.2,
+        "interference_mm": 0.0,
+        "declared": "slide",
         "verdict": "ok"
       },
       {
@@ -1004,38 +1069,47 @@
       },
       {
         "a": "mod_2_spk_l",
-        "b": "key_back_1",
+        "b": "front_pillar_l",
         "contact": false,
-        "clearance_mm": 0.1,
+        "clearance_mm": 0.2,
         "interference_mm": 0.0,
-        "declared": "snug",
+        "declared": "slide",
         "verdict": "ok"
       },
       {
         "a": "mod_2_spk_l",
-        "b": "key_bot_1",
+        "b": "bridge_back_1",
         "contact": false,
-        "clearance_mm": 0.1,
+        "clearance_mm": 0.2,
         "interference_mm": 0.0,
-        "declared": "snug",
+        "declared": "slide",
         "verdict": "ok"
       },
       {
         "a": "mod_2_spk_l",
-        "b": "key_back_2",
+        "b": "bridge_back_2",
         "contact": false,
-        "clearance_mm": 0.1,
+        "clearance_mm": 0.2,
         "interference_mm": 0.0,
-        "declared": "snug",
+        "declared": "slide",
         "verdict": "ok"
       },
       {
         "a": "mod_2_spk_l",
-        "b": "key_bot_2",
+        "b": "bridge_bot_1",
         "contact": false,
-        "clearance_mm": 0.1,
+        "clearance_mm": 0.2,
         "interference_mm": 0.0,
-        "declared": "snug",
+        "declared": "slide",
+        "verdict": "ok"
+      },
+      {
+        "a": "mod_2_spk_l",
+        "b": "bridge_bot_2",
+        "contact": false,
+        "clearance_mm": 0.2,
+        "interference_mm": 0.0,
+        "declared": "slide",
         "verdict": "ok"
       },
       {
@@ -1049,38 +1123,38 @@
       },
       {
         "a": "mod_3_spk_m",
-        "b": "key_back_2",
+        "b": "bridge_back_2",
         "contact": false,
-        "clearance_mm": 0.1,
+        "clearance_mm": 0.2,
         "interference_mm": 0.0,
-        "declared": "snug",
+        "declared": "slide",
         "verdict": "ok"
       },
       {
         "a": "mod_3_spk_m",
-        "b": "key_bot_2",
+        "b": "bridge_back_3",
         "contact": false,
-        "clearance_mm": 0.1,
+        "clearance_mm": 0.2,
         "interference_mm": 0.0,
-        "declared": "snug",
+        "declared": "slide",
         "verdict": "ok"
       },
       {
         "a": "mod_3_spk_m",
-        "b": "key_back_3",
+        "b": "bridge_bot_2",
         "contact": false,
-        "clearance_mm": 0.1,
+        "clearance_mm": 0.2,
         "interference_mm": 0.0,
-        "declared": "snug",
+        "declared": "slide",
         "verdict": "ok"
       },
       {
         "a": "mod_3_spk_m",
-        "b": "key_bot_3",
+        "b": "bridge_bot_3",
         "contact": false,
-        "clearance_mm": 0.1,
+        "clearance_mm": 0.2,
         "interference_mm": 0.0,
-        "declared": "snug",
+        "declared": "slide",
         "verdict": "ok"
       },
       {
@@ -1094,8 +1168,17 @@
       },
       {
         "a": "mod_4_spk_r",
+        "b": "front_pillar_r",
+        "contact": false,
+        "clearance_mm": 0.2,
+        "interference_mm": 0.0,
+        "declared": "slide",
+        "verdict": "ok"
+      },
+      {
+        "a": "mod_4_spk_r",
         "b": "hub_rear_plate",
-        "contact": true,
+        "contact": false,
         "clearance_mm": 0.2,
         "interference_mm": 0.0,
         "declared": null,
@@ -1103,47 +1186,65 @@
       },
       {
         "a": "mod_4_spk_r",
-        "b": "key_back_3",
+        "b": "bridge_back_3",
         "contact": false,
-        "clearance_mm": 0.1,
+        "clearance_mm": 0.2,
         "interference_mm": 0.0,
-        "declared": "snug",
+        "declared": "slide",
         "verdict": "ok"
       },
       {
         "a": "mod_4_spk_r",
-        "b": "key_bot_3",
+        "b": "bridge_back_4",
         "contact": false,
-        "clearance_mm": 0.1,
+        "clearance_mm": 0.2,
         "interference_mm": 0.0,
-        "declared": "snug",
+        "declared": "slide",
         "verdict": "ok"
       },
       {
         "a": "mod_4_spk_r",
-        "b": "key_back_4",
+        "b": "bridge_bot_3",
         "contact": false,
-        "clearance_mm": 0.1,
+        "clearance_mm": 0.2,
         "interference_mm": 0.0,
-        "declared": "snug",
+        "declared": "slide",
         "verdict": "ok"
       },
       {
         "a": "mod_4_spk_r",
-        "b": "key_bot_4",
+        "b": "bridge_bot_4",
         "contact": false,
-        "clearance_mm": 0.1,
+        "clearance_mm": 0.2,
         "interference_mm": 0.0,
-        "declared": "snug",
+        "declared": "slide",
+        "verdict": "ok"
+      },
+      {
+        "a": "kb_stand_l",
+        "b": "front_pillar_l",
+        "contact": false,
+        "clearance_mm": 0.2,
+        "interference_mm": 0.0,
+        "declared": "slide",
+        "verdict": "ok"
+      },
+      {
+        "a": "kb_stand_r",
+        "b": "front_pillar_r",
+        "contact": false,
+        "clearance_mm": 0.2,
+        "interference_mm": 0.0,
+        "declared": "slide",
         "verdict": "ok"
       },
       {
         "a": "hub_rear_plate",
-        "b": "key_back_4",
+        "b": "bridge_back_4",
         "contact": false,
-        "clearance_mm": 0.1,
+        "clearance_mm": 0.2,
         "interference_mm": 0.0,
-        "declared": "snug",
+        "declared": "slide",
         "verdict": "ok"
       }
     ],
@@ -1155,6 +1256,11 @@
       },
       {
         "a": "retractable_case",
+        "b": "mod_1_left",
+        "kind": "slide"
+      },
+      {
+        "a": "watch_dock",
         "b": "mod_1_left",
         "kind": "slide"
       },
@@ -1174,89 +1280,104 @@
         "kind": "slide"
       },
       {
-        "a": "watch_dock",
+        "a": "front_pillar_l",
+        "b": "mod_2_spk_l",
+        "kind": "slide"
+      },
+      {
+        "a": "front_pillar_l",
+        "b": "kb_stand_l",
+        "kind": "slide"
+      },
+      {
+        "a": "front_pillar_r",
+        "b": "mod_4_spk_r",
+        "kind": "slide"
+      },
+      {
+        "a": "front_pillar_r",
+        "b": "kb_stand_r",
+        "kind": "slide"
+      },
+      {
+        "a": "bridge_back_1",
         "b": "mod_1_left",
         "kind": "slide"
       },
       {
-        "a": "key_back_1",
+        "a": "bridge_back_1",
+        "b": "mod_2_spk_l",
+        "kind": "slide"
+      },
+      {
+        "a": "bridge_bot_1",
         "b": "mod_1_left",
-        "kind": "snug"
+        "kind": "slide"
       },
       {
-        "a": "key_back_1",
+        "a": "bridge_bot_1",
         "b": "mod_2_spk_l",
-        "kind": "snug"
+        "kind": "slide"
       },
       {
-        "a": "key_bot_1",
-        "b": "mod_1_left",
-        "kind": "snug"
-      },
-      {
-        "a": "key_bot_1",
+        "a": "bridge_back_2",
         "b": "mod_2_spk_l",
-        "kind": "snug"
+        "kind": "slide"
       },
       {
-        "a": "key_back_2",
-        "b": "mod_2_spk_l",
-        "kind": "snug"
-      },
-      {
-        "a": "key_back_2",
+        "a": "bridge_back_2",
         "b": "mod_3_spk_m",
-        "kind": "snug"
+        "kind": "slide"
       },
       {
-        "a": "key_bot_2",
+        "a": "bridge_bot_2",
         "b": "mod_2_spk_l",
-        "kind": "snug"
+        "kind": "slide"
       },
       {
-        "a": "key_bot_2",
+        "a": "bridge_bot_2",
         "b": "mod_3_spk_m",
-        "kind": "snug"
+        "kind": "slide"
       },
       {
-        "a": "key_back_3",
+        "a": "bridge_back_3",
         "b": "mod_3_spk_m",
-        "kind": "snug"
+        "kind": "slide"
       },
       {
-        "a": "key_back_3",
+        "a": "bridge_back_3",
         "b": "mod_4_spk_r",
-        "kind": "snug"
+        "kind": "slide"
       },
       {
-        "a": "key_bot_3",
+        "a": "bridge_bot_3",
         "b": "mod_3_spk_m",
-        "kind": "snug"
+        "kind": "slide"
       },
       {
-        "a": "key_bot_3",
+        "a": "bridge_bot_3",
         "b": "mod_4_spk_r",
-        "kind": "snug"
+        "kind": "slide"
       },
       {
-        "a": "key_back_4",
+        "a": "bridge_back_4",
         "b": "mod_4_spk_r",
-        "kind": "snug"
+        "kind": "slide"
       },
       {
-        "a": "key_back_4",
+        "a": "bridge_back_4",
         "b": "hub_rear_plate",
-        "kind": "snug"
+        "kind": "slide"
       },
       {
-        "a": "key_bot_4",
+        "a": "bridge_bot_4",
         "b": "mod_4_spk_r",
-        "kind": "snug"
+        "kind": "slide"
       },
       {
-        "a": "key_bot_4",
+        "a": "bridge_bot_4",
         "b": "mod_5_hub",
-        "kind": "snug"
+        "kind": "slide"
       }
     ],
     "buried": [],
@@ -1267,356 +1388,392 @@
       "filament": 1,
       "color": "white",
       "hex": "#FFFFFF",
-      "used_g": 1166.84
+      "used_g": 1388.09
     },
     {
       "filament": 2,
       "color": "#ff6a1a",
       "hex": "#FF6A1A",
-      "used_g": 109.51
+      "used_g": 153.12
     }
   ],
   "mesh_metrics": {
     "mod_1_left": {
-      "triangles": 248,
+      "triangles": 1104,
       "size_mm": [
         132.0,
-        98.00000762939453,
+        102.50000762939453,
         138.0
       ],
-      "total_area_mm2": 158420.66697312996,
-      "downfacing_area_mm2": 11748.132703164236,
-      "overhang_area_mm2": 637.0575558031451,
-      "overhang_fraction": 0.004021303331030652,
+      "total_area_mm2": 161291.13933843496,
+      "downfacing_area_mm2": 13065.480320627707,
+      "overhang_area_mm2": 769.4140996768697,
+      "overhang_fraction": 0.004770343261463475,
       "worst_overhang_slope_deg": 0.0,
-      "highest_overhang_mm": 92.0,
-      "bed_contact_area_mm2": 9553.915073871613,
-      "aspect_ratio": 1.4081631556792624,
-      "min_dimension_mm": 98.00000762939453,
+      "highest_overhang_mm": 127.69999694824219,
+      "bed_contact_area_mm2": 10441.878447471769,
+      "aspect_ratio": 1.3463413632022494,
+      "min_dimension_mm": 102.50000762939453,
       "slope_threshold_deg": 45.0
     },
     "mod_5_hub": {
-      "triangles": 440,
+      "triangles": 1518,
       "size_mm": [
         150.0,
-        141.19296264648438,
+        145.38980102539062,
         128.702880859375
       ],
-      "total_area_mm2": 136073.8383485557,
-      "downfacing_area_mm2": 42843.30711130521,
-      "overhang_area_mm2": 55.51231924583882,
-      "overhang_fraction": 0.0004079573261073372,
-      "worst_overhang_slope_deg": 21.151493282596135,
-      "highest_overhang_mm": 22.38311195373535,
-      "bed_contact_area_mm2": 9640.47915091066,
-      "aspect_ratio": 0.9115389212535915,
+      "total_area_mm2": 138443.56290137238,
+      "downfacing_area_mm2": 43149.52976410037,
+      "overhang_area_mm2": 704.372297253804,
+      "overhang_fraction": 0.005087793773088612,
+      "worst_overhang_slope_deg": 12.027081042047104,
+      "highest_overhang_mm": 112.30313873291016,
+      "bed_contact_area_mm2": 9617.492305079482,
+      "aspect_ratio": 0.8852263360405765,
       "min_dimension_mm": 128.702880859375,
       "slope_threshold_deg": 45.0
     },
     "mod_2_spk_l": {
-      "triangles": 212,
+      "triangles": 1600,
       "size_mm": [
-        168.0,
-        98.00000762939453,
+        176.0,
+        102.50000762939453,
         138.0
       ],
-      "total_area_mm2": 113025.35779186961,
-      "downfacing_area_mm2": 15302.851022566121,
-      "overhang_area_mm2": 546.9067521803614,
-      "overhang_fraction": 0.004838796911286599,
-      "worst_overhang_slope_deg": 37.99999919359428,
-      "highest_overhang_mm": 90.0,
-      "bed_contact_area_mm2": 12176.000144958496,
-      "aspect_ratio": 1.4081631556792624,
-      "min_dimension_mm": 98.00000762939453,
+      "total_area_mm2": 141611.0019134707,
+      "downfacing_area_mm2": 18893.369461591483,
+      "overhang_area_mm2": 1081.2045028927118,
+      "overhang_fraction": 0.0076350318003778105,
+      "worst_overhang_slope_deg": 0.0,
+      "highest_overhang_mm": 127.69999694824219,
+      "bed_contact_area_mm2": 14114.096750791068,
+      "aspect_ratio": 1.3463413632022494,
+      "min_dimension_mm": 102.50000762939453,
       "slope_threshold_deg": 45.0
     },
     "mod_3_spk_m": {
-      "triangles": 296,
+      "triangles": 1092,
       "size_mm": [
         166.0,
-        98.00000762939453,
+        102.50000762939453,
         138.0
       ],
-      "total_area_mm2": 107447.95931066156,
-      "downfacing_area_mm2": 15140.25727214568,
-      "overhang_area_mm2": 546.9067231348398,
-      "overhang_fraction": 0.0050899684521097536,
-      "worst_overhang_slope_deg": 37.99999919359428,
-      "highest_overhang_mm": 69.99999237060547,
-      "bed_contact_area_mm2": 12036.000141143799,
-      "aspect_ratio": 1.4081631556792624,
-      "min_dimension_mm": 98.00000762939453,
+      "total_area_mm2": 110702.54423380352,
+      "downfacing_area_mm2": 16210.394800960186,
+      "overhang_area_mm2": 562.0338447107039,
+      "overhang_fraction": 0.005076973149990931,
+      "worst_overhang_slope_deg": 7.499352701395837,
+      "highest_overhang_mm": 127.69999694824219,
+      "bed_contact_area_mm2": 12911.096827661619,
+      "aspect_ratio": 1.3463413632022494,
+      "min_dimension_mm": 102.50000762939453,
       "slope_threshold_deg": 45.0
     },
     "mod_4_spk_r": {
-      "triangles": 228,
+      "triangles": 1614,
       "size_mm": [
-        168.0,
-        98.00000762939453,
+        176.0,
+        102.50000762939453,
         138.0
       ],
-      "total_area_mm2": 113216.48560926487,
-      "downfacing_area_mm2": 15263.471414357688,
-      "overhang_area_mm2": 507.52703735304374,
-      "overhang_fraction": 0.0044828015515746686,
-      "worst_overhang_slope_deg": 37.99999919359428,
-      "highest_overhang_mm": 90.0,
-      "bed_contact_area_mm2": 12176.000144958496,
-      "aspect_ratio": 1.4081631556792624,
-      "min_dimension_mm": 98.00000762939453,
+      "total_area_mm2": 141790.42343010183,
+      "downfacing_area_mm2": 18850.98264162672,
+      "overhang_area_mm2": 1034.2105248029702,
+      "overhang_fraction": 0.007293937769448888,
+      "worst_overhang_slope_deg": 0.0,
+      "highest_overhang_mm": 127.69999694824219,
+      "bed_contact_area_mm2": 14114.096758997068,
+      "aspect_ratio": 1.3463413632022494,
+      "min_dimension_mm": 102.50000762939453,
       "slope_threshold_deg": 45.0
     },
     "kb_stand_l": {
-      "triangles": 60,
+      "triangles": 686,
       "size_mm": [
-        59.590972900390625,
-        152.44063568115234,
+        57.55445098876953,
+        153.11334228515625,
         60.0
       ],
-      "total_area_mm2": 38270.8024734894,
-      "downfacing_area_mm2": 2881.147449544005,
-      "overhang_area_mm2": 0.0,
-      "overhang_fraction": 0.0,
-      "worst_overhang_slope_deg": null,
-      "highest_overhang_mm": 0.0,
-      "bed_contact_area_mm2": 2881.147449544005,
-      "aspect_ratio": 1.0068639104163157,
-      "min_dimension_mm": 59.590972900390625,
+      "total_area_mm2": 40070.27910268156,
+      "downfacing_area_mm2": 4226.962231698373,
+      "overhang_area_mm2": 89.91642626029383,
+      "overhang_fraction": 0.002243968054973605,
+      "worst_overhang_slope_deg": 0.0,
+      "highest_overhang_mm": 37.20001220703125,
+      "bed_contact_area_mm2": 3186.722264977594,
+      "aspect_ratio": 1.0424910492449604,
+      "min_dimension_mm": 57.55445098876953,
       "slope_threshold_deg": 45.0
     },
     "kb_stand_r": {
-      "triangles": 60,
+      "triangles": 686,
       "size_mm": [
-        59.590980529785156,
-        152.44063568115234,
+        57.55445861816406,
+        153.11334228515625,
         60.0
       ],
-      "total_area_mm2": 38270.803443597135,
-      "downfacing_area_mm2": 2881.147117841261,
-      "overhang_area_mm2": 0.0,
-      "overhang_fraction": 0.0,
-      "worst_overhang_slope_deg": null,
-      "highest_overhang_mm": 0.0,
-      "bed_contact_area_mm2": 2881.147117841261,
-      "aspect_ratio": 1.0068637815081831,
-      "min_dimension_mm": 59.590980529785156,
+      "total_area_mm2": 40070.27886401742,
+      "downfacing_area_mm2": 3857.6396322585965,
+      "overhang_area_mm2": 496.7831772224931,
+      "overhang_fraction": 0.012397796853582615,
+      "worst_overhang_slope_deg": 0.0,
+      "highest_overhang_mm": 37.20001220703125,
+      "bed_contact_area_mm2": 3186.7218155002483,
+      "aspect_ratio": 1.0424909110527907,
+      "min_dimension_mm": 57.55445861816406,
+      "slope_threshold_deg": 45.0
+    },
+    "front_pillar_l": {
+      "triangles": 444,
+      "size_mm": [
+        86.30000305175781,
+        22.0,
+        14.0
+      ],
+      "total_area_mm2": 5274.9997197297,
+      "downfacing_area_mm2": 1247.0776699426133,
+      "overhang_area_mm2": 91.22566457780758,
+      "overhang_fraction": 0.017293965767733187,
+      "worst_overhang_slope_deg": 0.0,
+      "highest_overhang_mm": 9.850006103515625,
+      "bed_contact_area_mm2": 1035.5999450683594,
+      "aspect_ratio": 0.6363636363636364,
+      "min_dimension_mm": 14.0,
+      "slope_threshold_deg": 45.0
+    },
+    "front_pillar_r": {
+      "triangles": 444,
+      "size_mm": [
+        86.29999923706055,
+        22.0,
+        14.0
+      ],
+      "total_area_mm2": 5274.997898131681,
+      "downfacing_area_mm2": 1194.3748321627959,
+      "overhang_area_mm2": 91.22593453036313,
+      "overhang_fraction": 0.01729402291566294,
+      "worst_overhang_slope_deg": 0.0,
+      "highest_overhang_mm": 9.8499755859375,
+      "bed_contact_area_mm2": 1035.5999908447266,
+      "aspect_ratio": 0.6363636363636364,
+      "min_dimension_mm": 14.0,
       "slope_threshold_deg": 45.0
     },
     "watch_dock": {
-      "triangles": 240,
+      "triangles": 738,
       "size_mm": [
         59.49238967895508,
-        91.74619674682617,
+        89.74619674682617,
         7.100006103515625
       ],
-      "total_area_mm2": 13212.21970930026,
-      "downfacing_area_mm2": 6064.904676106776,
+      "total_area_mm2": 13057.611212050186,
+      "downfacing_area_mm2": 5917.857994388693,
       "overhang_area_mm2": 0.0,
       "overhang_fraction": 0.0,
       "worst_overhang_slope_deg": null,
       "highest_overhang_mm": 0.0,
-      "bed_contact_area_mm2": 4486.338486112982,
+      "bed_contact_area_mm2": 4365.965270016262,
       "aspect_ratio": 0.11934309819844388,
       "min_dimension_mm": 7.100006103515625,
       "slope_threshold_deg": 45.0
     },
     "drawer_body": {
-      "triangles": 180,
+      "triangles": 182,
       "size_mm": [
         81.60000228881836,
-        133.8274154663086,
+        132.08636474609375,
         47.599998474121094
       ],
-      "total_area_mm2": 69770.07940738325,
-      "downfacing_area_mm2": 14039.031571367119,
+      "total_area_mm2": 69074.35399745425,
+      "downfacing_area_mm2": 13896.961654662435,
       "overhang_area_mm2": 0.0,
       "overhang_fraction": 0.0,
       "worst_overhang_slope_deg": null,
       "highest_overhang_mm": 0.0,
-      "bed_contact_area_mm2": 10054.855955873296,
+      "bed_contact_area_mm2": 9912.786039168612,
       "aspect_ratio": 0.5833332982717786,
       "min_dimension_mm": 47.599998474121094,
       "slope_threshold_deg": 45.0
     },
     "retractable_case": {
-      "triangles": 68,
+      "triangles": 520,
       "size_mm": [
         33.600006103515625,
-        108.87631225585938,
-        84.70834350585938
+        121.88765716552734,
+        118.33797454833984
       ],
-      "total_area_mm2": 38916.96754852314,
-      "downfacing_area_mm2": 7989.435393794645,
-      "overhang_area_mm2": 0.0,
-      "overhang_fraction": 0.0,
-      "worst_overhang_slope_deg": null,
-      "highest_overhang_mm": 0.0,
-      "bed_contact_area_mm2": 2040.3127135897857,
-      "aspect_ratio": 2.5210811940000273,
+      "total_area_mm2": 45810.237330268166,
+      "downfacing_area_mm2": 6195.283498205421,
+      "overhang_area_mm2": 215.246799345824,
+      "overhang_fraction": 0.0046986615195639715,
+      "worst_overhang_slope_deg": 21.150371698893657,
+      "highest_overhang_mm": 113.62714385986328,
+      "bed_contact_area_mm2": 2489.8175017978065,
+      "aspect_ratio": 3.5219628884519145,
       "min_dimension_mm": 33.600006103515625,
       "slope_threshold_deg": 45.0
     },
     "hub_rear_plate": {
-      "triangles": 124,
+      "triangles": 1178,
       "size_mm": [
-        150.0,
+        149.79998779296875,
         81.60000228881836,
-        94.5
+        98.19999694824219
       ],
-      "total_area_mm2": 31164.862182800334,
-      "downfacing_area_mm2": 8788.40047454834,
-      "overhang_area_mm2": 24.0,
-      "overhang_fraction": 0.0007700980629795767,
+      "total_area_mm2": 33448.566359841556,
+      "downfacing_area_mm2": 9538.555307910665,
+      "overhang_area_mm2": 48.0,
+      "overhang_fraction": 0.001435039083098908,
       "worst_overhang_slope_deg": 0.0,
       "highest_overhang_mm": 6.5,
-      "bed_contact_area_mm2": 8764.40047454834,
-      "aspect_ratio": 1.1580882028106183,
+      "bed_contact_area_mm2": 9340.912932712527,
+      "aspect_ratio": 1.2034313013946878,
       "min_dimension_mm": 81.60000228881836,
       "slope_threshold_deg": 45.0
     },
-    "key_back_1": {
-      "triangles": 20,
+    "bridge_back_1": {
+      "triangles": 804,
       "size_mm": [
-        23.79999542236328,
-        17.743846893310547,
-        6.0
+        36.0,
+        56.00000190734863,
+        4.5
       ],
-      "total_area_mm2": 1210.3127323812273,
-      "downfacing_area_mm2": 351.4984339805087,
+      "total_area_mm2": 4975.060851300112,
+      "downfacing_area_mm2": 1980.096680600749,
       "overhang_area_mm2": 0.0,
       "overhang_fraction": 0.0,
       "worst_overhang_slope_deg": null,
       "highest_overhang_mm": 0.0,
-      "bed_contact_area_mm2": 351.4984339805087,
-      "aspect_ratio": 0.33814538843107395,
-      "min_dimension_mm": 6.0,
+      "bed_contact_area_mm2": 1980.096680600749,
+      "aspect_ratio": 0.125,
+      "min_dimension_mm": 4.5,
       "slope_threshold_deg": 45.0
     },
-    "key_bot_1": {
-      "triangles": 12,
+    "bridge_back_2": {
+      "triangles": 804,
       "size_mm": [
-        24.593833923339844,
-        23.899999618530273,
-        5.099999904632568
+        36.0,
+        56.00000190734863,
+        4.5
       ],
-      "total_area_mm2": 1506.4646002188538,
-      "downfacing_area_mm2": 707.8302583797167,
+      "total_area_mm2": 4975.0608549513,
+      "downfacing_area_mm2": 1980.6404066545927,
       "overhang_area_mm2": 0.0,
       "overhang_fraction": 0.0,
       "worst_overhang_slope_deg": null,
       "highest_overhang_mm": 0.0,
-      "bed_contact_area_mm2": 400.2695614823606,
-      "aspect_ratio": 0.2133891207545631,
-      "min_dimension_mm": 5.099999904632568,
+      "bed_contact_area_mm2": 1980.096770409902,
+      "aspect_ratio": 0.125,
+      "min_dimension_mm": 4.5,
       "slope_threshold_deg": 45.0
     },
-    "key_back_2": {
-      "triangles": 20,
+    "bridge_back_3": {
+      "triangles": 804,
       "size_mm": [
-        23.79998779296875,
-        17.743846893310547,
-        6.0
+        36.0,
+        56.00000190734863,
+        4.5
       ],
-      "total_area_mm2": 1210.312418207349,
-      "downfacing_area_mm2": 351.49832130316645,
+      "total_area_mm2": 4975.060854951299,
+      "downfacing_area_mm2": 1980.6404066545927,
       "overhang_area_mm2": 0.0,
       "overhang_fraction": 0.0,
       "worst_overhang_slope_deg": null,
       "highest_overhang_mm": 0.0,
-      "bed_contact_area_mm2": 351.49832130316645,
-      "aspect_ratio": 0.33814538843107395,
-      "min_dimension_mm": 6.0,
+      "bed_contact_area_mm2": 1980.096770409902,
+      "aspect_ratio": 0.125,
+      "min_dimension_mm": 4.5,
       "slope_threshold_deg": 45.0
     },
-    "key_bot_2": {
-      "triangles": 12,
+    "bridge_back_4": {
+      "triangles": 804,
       "size_mm": [
-        24.59381103515625,
-        23.899999618530273,
-        5.099999904632568
+        36.0,
+        56.00000190734863,
+        4.5
       ],
-      "total_area_mm2": 1506.4636029332223,
-      "downfacing_area_mm2": 707.8299248513986,
+      "total_area_mm2": 4975.060860001454,
+      "downfacing_area_mm2": 1980.870048078181,
       "overhang_area_mm2": 0.0,
       "overhang_fraction": 0.0,
       "worst_overhang_slope_deg": null,
       "highest_overhang_mm": 0.0,
-      "bed_contact_area_mm2": 400.2695614823606,
-      "aspect_ratio": 0.2133891207545631,
-      "min_dimension_mm": 5.099999904632568,
+      "bed_contact_area_mm2": 1980.0966703112936,
+      "aspect_ratio": 0.125,
+      "min_dimension_mm": 4.5,
       "slope_threshold_deg": 45.0
     },
-    "key_back_3": {
-      "triangles": 20,
+    "bridge_bot_1": {
+      "triangles": 404,
       "size_mm": [
-        23.79998779296875,
-        17.743846893310547,
-        6.0
+        35.600006103515625,
+        21.799999237060547,
+        3.800001859664917
       ],
-      "total_area_mm2": 1210.312418207349,
-      "downfacing_area_mm2": 351.49832130316645,
+      "total_area_mm2": 1982.8646542280492,
+      "downfacing_area_mm2": 850.8407064287599,
       "overhang_area_mm2": 0.0,
       "overhang_fraction": 0.0,
       "worst_overhang_slope_deg": null,
       "highest_overhang_mm": 0.0,
-      "bed_contact_area_mm2": 351.49832130316645,
-      "aspect_ratio": 0.33814538843107395,
-      "min_dimension_mm": 6.0,
+      "bed_contact_area_mm2": 705.7884460676621,
+      "aspect_ratio": 0.17431201801167123,
+      "min_dimension_mm": 3.800001859664917,
       "slope_threshold_deg": 45.0
     },
-    "key_bot_3": {
-      "triangles": 12,
+    "bridge_bot_2": {
+      "triangles": 404,
       "size_mm": [
-        24.59381103515625,
-        23.899999618530273,
-        5.099999904632568
+        35.5999755859375,
+        21.799999237060547,
+        3.800001859664917
       ],
-      "total_area_mm2": 1506.4636029332223,
-      "downfacing_area_mm2": 707.8299248513986,
+      "total_area_mm2": 1982.8631500953954,
+      "downfacing_area_mm2": 850.840006574247,
       "overhang_area_mm2": 0.0,
       "overhang_fraction": 0.0,
       "worst_overhang_slope_deg": null,
       "highest_overhang_mm": 0.0,
-      "bed_contact_area_mm2": 400.2695614823606,
-      "aspect_ratio": 0.2133891207545631,
-      "min_dimension_mm": 5.099999904632568,
+      "bed_contact_area_mm2": 705.7878705570517,
+      "aspect_ratio": 0.17431201801167123,
+      "min_dimension_mm": 3.800001859664917,
       "slope_threshold_deg": 45.0
     },
-    "key_back_4": {
-      "triangles": 20,
+    "bridge_bot_3": {
+      "triangles": 404,
       "size_mm": [
-        23.800048828125,
-        17.743846893310547,
-        6.0
+        35.5999755859375,
+        21.799999237060547,
+        3.800001859664917
       ],
-      "total_area_mm2": 1210.3149315984142,
-      "downfacing_area_mm2": 351.4992227219045,
+      "total_area_mm2": 1982.8631500953948,
+      "downfacing_area_mm2": 850.840006574247,
       "overhang_area_mm2": 0.0,
       "overhang_fraction": 0.0,
       "worst_overhang_slope_deg": null,
       "highest_overhang_mm": 0.0,
-      "bed_contact_area_mm2": 351.4992227219045,
-      "aspect_ratio": 0.33814538843107395,
-      "min_dimension_mm": 6.0,
+      "bed_contact_area_mm2": 705.7878705570517,
+      "aspect_ratio": 0.17431201801167123,
+      "min_dimension_mm": 3.800001859664917,
       "slope_threshold_deg": 45.0
     },
-    "key_bot_4": {
-      "triangles": 12,
+    "bridge_bot_4": {
+      "triangles": 404,
       "size_mm": [
-        24.5938720703125,
-        23.899999618530273,
-        5.099999904632568
+        35.5999755859375,
+        21.799999237060547,
+        3.800001859664917
       ],
-      "total_area_mm2": 1506.4662623628403,
-      "downfacing_area_mm2": 707.8308142615147,
+      "total_area_mm2": 1982.8631294912918,
+      "downfacing_area_mm2": 850.8399565243898,
       "overhang_area_mm2": 0.0,
       "overhang_fraction": 0.0,
       "worst_overhang_slope_deg": null,
       "highest_overhang_mm": 0.0,
-      "bed_contact_area_mm2": 400.2695614823606,
-      "aspect_ratio": 0.2133891207545631,
-      "min_dimension_mm": 5.099999904632568,
+      "bed_contact_area_mm2": 705.7878205071945,
+      "aspect_ratio": 0.17431201801167123,
+      "min_dimension_mm": 3.800001859664917,
       "slope_threshold_deg": 45.0
     }
   },
@@ -1625,7 +1782,7 @@
       "a": "mod_1_left",
       "b": "mod_2_spk_l",
       "contact": true,
-      "clearance_mm": 0.5,
+      "clearance_mm": null,
       "interference_mm": 0.0,
       "declared": null,
       "verdict": "clear"
@@ -1668,35 +1825,17 @@
     },
     {
       "a": "mod_1_left",
-      "b": "key_back_1",
+      "b": "bridge_back_1",
       "contact": false,
-      "clearance_mm": 0.1,
+      "clearance_mm": 0.2,
       "interference_mm": 0.0,
-      "declared": "snug",
+      "declared": "slide",
       "verdict": "ok"
     },
     {
       "a": "mod_1_left",
-      "b": "key_bot_1",
+      "b": "bridge_bot_1",
       "contact": false,
-      "clearance_mm": 0.1,
-      "interference_mm": 0.0,
-      "declared": "snug",
-      "verdict": "ok"
-    },
-    {
-      "a": "mod_5_hub",
-      "b": "mod_4_spk_r",
-      "contact": true,
-      "clearance_mm": 1.185,
-      "interference_mm": 0.0,
-      "declared": null,
-      "verdict": "clear"
-    },
-    {
-      "a": "mod_5_hub",
-      "b": "hub_rear_plate",
-      "contact": true,
       "clearance_mm": 0.2,
       "interference_mm": 0.0,
       "declared": "slide",
@@ -1704,20 +1843,29 @@
     },
     {
       "a": "mod_5_hub",
-      "b": "key_back_4",
+      "b": "mod_4_spk_r",
       "contact": true,
-      "clearance_mm": null,
+      "clearance_mm": 0.897,
       "interference_mm": 0.0,
       "declared": null,
       "verdict": "clear"
     },
     {
       "a": "mod_5_hub",
-      "b": "key_bot_4",
+      "b": "hub_rear_plate",
       "contact": false,
-      "clearance_mm": 0.1,
+      "clearance_mm": 0.2,
       "interference_mm": 0.0,
-      "declared": "snug",
+      "declared": "slide",
+      "verdict": "ok"
+    },
+    {
+      "a": "mod_5_hub",
+      "b": "bridge_bot_4",
+      "contact": false,
+      "clearance_mm": 0.2,
+      "interference_mm": 0.0,
+      "declared": "slide",
       "verdict": "ok"
     },
     {
@@ -1740,38 +1888,47 @@
     },
     {
       "a": "mod_2_spk_l",
-      "b": "key_back_1",
+      "b": "front_pillar_l",
       "contact": false,
-      "clearance_mm": 0.1,
+      "clearance_mm": 0.2,
       "interference_mm": 0.0,
-      "declared": "snug",
+      "declared": "slide",
       "verdict": "ok"
     },
     {
       "a": "mod_2_spk_l",
-      "b": "key_bot_1",
+      "b": "bridge_back_1",
       "contact": false,
-      "clearance_mm": 0.1,
+      "clearance_mm": 0.2,
       "interference_mm": 0.0,
-      "declared": "snug",
+      "declared": "slide",
       "verdict": "ok"
     },
     {
       "a": "mod_2_spk_l",
-      "b": "key_back_2",
+      "b": "bridge_back_2",
       "contact": false,
-      "clearance_mm": 0.1,
+      "clearance_mm": 0.2,
       "interference_mm": 0.0,
-      "declared": "snug",
+      "declared": "slide",
       "verdict": "ok"
     },
     {
       "a": "mod_2_spk_l",
-      "b": "key_bot_2",
+      "b": "bridge_bot_1",
       "contact": false,
-      "clearance_mm": 0.1,
+      "clearance_mm": 0.2,
       "interference_mm": 0.0,
-      "declared": "snug",
+      "declared": "slide",
+      "verdict": "ok"
+    },
+    {
+      "a": "mod_2_spk_l",
+      "b": "bridge_bot_2",
+      "contact": false,
+      "clearance_mm": 0.2,
+      "interference_mm": 0.0,
+      "declared": "slide",
       "verdict": "ok"
     },
     {
@@ -1785,38 +1942,38 @@
     },
     {
       "a": "mod_3_spk_m",
-      "b": "key_back_2",
+      "b": "bridge_back_2",
       "contact": false,
-      "clearance_mm": 0.1,
+      "clearance_mm": 0.2,
       "interference_mm": 0.0,
-      "declared": "snug",
+      "declared": "slide",
       "verdict": "ok"
     },
     {
       "a": "mod_3_spk_m",
-      "b": "key_bot_2",
+      "b": "bridge_back_3",
       "contact": false,
-      "clearance_mm": 0.1,
+      "clearance_mm": 0.2,
       "interference_mm": 0.0,
-      "declared": "snug",
+      "declared": "slide",
       "verdict": "ok"
     },
     {
       "a": "mod_3_spk_m",
-      "b": "key_back_3",
+      "b": "bridge_bot_2",
       "contact": false,
-      "clearance_mm": 0.1,
+      "clearance_mm": 0.2,
       "interference_mm": 0.0,
-      "declared": "snug",
+      "declared": "slide",
       "verdict": "ok"
     },
     {
       "a": "mod_3_spk_m",
-      "b": "key_bot_3",
+      "b": "bridge_bot_3",
       "contact": false,
-      "clearance_mm": 0.1,
+      "clearance_mm": 0.2,
       "interference_mm": 0.0,
-      "declared": "snug",
+      "declared": "slide",
       "verdict": "ok"
     },
     {
@@ -1830,8 +1987,17 @@
     },
     {
       "a": "mod_4_spk_r",
+      "b": "front_pillar_r",
+      "contact": false,
+      "clearance_mm": 0.2,
+      "interference_mm": 0.0,
+      "declared": "slide",
+      "verdict": "ok"
+    },
+    {
+      "a": "mod_4_spk_r",
       "b": "hub_rear_plate",
-      "contact": true,
+      "contact": false,
       "clearance_mm": 0.2,
       "interference_mm": 0.0,
       "declared": null,
@@ -1839,47 +2005,65 @@
     },
     {
       "a": "mod_4_spk_r",
-      "b": "key_back_3",
+      "b": "bridge_back_3",
       "contact": false,
-      "clearance_mm": 0.1,
+      "clearance_mm": 0.2,
       "interference_mm": 0.0,
-      "declared": "snug",
+      "declared": "slide",
       "verdict": "ok"
     },
     {
       "a": "mod_4_spk_r",
-      "b": "key_bot_3",
+      "b": "bridge_back_4",
       "contact": false,
-      "clearance_mm": 0.1,
+      "clearance_mm": 0.2,
       "interference_mm": 0.0,
-      "declared": "snug",
+      "declared": "slide",
       "verdict": "ok"
     },
     {
       "a": "mod_4_spk_r",
-      "b": "key_back_4",
+      "b": "bridge_bot_3",
       "contact": false,
-      "clearance_mm": 0.1,
+      "clearance_mm": 0.2,
       "interference_mm": 0.0,
-      "declared": "snug",
+      "declared": "slide",
       "verdict": "ok"
     },
     {
       "a": "mod_4_spk_r",
-      "b": "key_bot_4",
+      "b": "bridge_bot_4",
       "contact": false,
-      "clearance_mm": 0.1,
+      "clearance_mm": 0.2,
       "interference_mm": 0.0,
-      "declared": "snug",
+      "declared": "slide",
+      "verdict": "ok"
+    },
+    {
+      "a": "kb_stand_l",
+      "b": "front_pillar_l",
+      "contact": false,
+      "clearance_mm": 0.2,
+      "interference_mm": 0.0,
+      "declared": "slide",
+      "verdict": "ok"
+    },
+    {
+      "a": "kb_stand_r",
+      "b": "front_pillar_r",
+      "contact": false,
+      "clearance_mm": 0.2,
+      "interference_mm": 0.0,
+      "declared": "slide",
       "verdict": "ok"
     },
     {
       "a": "hub_rear_plate",
-      "b": "key_back_4",
+      "b": "bridge_back_4",
       "contact": false,
-      "clearance_mm": 0.1,
+      "clearance_mm": 0.2,
       "interference_mm": 0.0,
-      "declared": "snug",
+      "declared": "slide",
       "verdict": "ok"
     }
   ],
@@ -1898,7 +2082,7 @@
       "filament": 1,
       "print_size_mm": [
         132.0,
-        98.00000762939453,
+        102.50000762939453,
         138.0
       ],
       "settings": {}
@@ -1911,7 +2095,7 @@
       "filament": 1,
       "print_size_mm": [
         150.0,
-        141.19296264648438,
+        145.38980102539062,
         128.702880859375
       ],
       "settings": {}
@@ -1923,8 +2107,8 @@
       "color": "white",
       "filament": 1,
       "print_size_mm": [
-        168.0,
-        98.00000762939453,
+        176.0,
+        102.50000762939453,
         138.0
       ],
       "settings": {}
@@ -1937,7 +2121,7 @@
       "filament": 1,
       "print_size_mm": [
         166.0,
-        98.00000762939453,
+        102.50000762939453,
         138.0
       ],
       "settings": {}
@@ -1949,8 +2133,8 @@
       "color": "white",
       "filament": 1,
       "print_size_mm": [
-        168.0,
-        98.00000762939453,
+        176.0,
+        102.50000762939453,
         138.0
       ],
       "settings": {}
@@ -1962,8 +2146,8 @@
       "color": "white",
       "filament": 1,
       "print_size_mm": [
-        59.590972900390625,
-        152.44063568115234,
+        57.55445098876953,
+        153.11334228515625,
         60.0
       ],
       "settings": {}
@@ -1975,9 +2159,35 @@
       "color": "white",
       "filament": 1,
       "print_size_mm": [
-        59.590980529785156,
-        152.44063568115234,
+        57.55445861816406,
+        153.11334228515625,
         60.0
+      ],
+      "settings": {}
+    },
+    {
+      "name": "front_pillar_l",
+      "object": "front_pillar_l",
+      "plate": 3,
+      "color": "white",
+      "filament": 1,
+      "print_size_mm": [
+        86.30000305175781,
+        22.0,
+        14.0
+      ],
+      "settings": {}
+    },
+    {
+      "name": "front_pillar_r",
+      "object": "front_pillar_r",
+      "plate": 3,
+      "color": "white",
+      "filament": 1,
+      "print_size_mm": [
+        86.29999923706055,
+        22.0,
+        14.0
       ],
       "settings": {}
     },
@@ -1989,7 +2199,7 @@
       "filament": 1,
       "print_size_mm": [
         59.49238967895508,
-        91.74619674682617,
+        89.74619674682617,
         7.100006103515625
       ],
       "settings": {}
@@ -2002,7 +2212,7 @@
       "filament": 1,
       "print_size_mm": [
         81.60000228881836,
-        120.8274154663086,
+        119.08636093139648,
         47.599998474121094
       ],
       "settings": {}
@@ -2015,7 +2225,7 @@
       "filament": 2,
       "print_size_mm": [
         36.0,
-        19.755908966064453,
+        19.75591278076172,
         11.000000953674316
       ],
       "settings": {}
@@ -2028,8 +2238,8 @@
       "filament": 2,
       "print_size_mm": [
         33.600006103515625,
-        108.87631225585938,
-        84.70834350585938
+        121.88765716552734,
+        118.33797454833984
       ],
       "settings": {}
     },
@@ -2040,113 +2250,113 @@
       "color": "#FF6A1A",
       "filament": 2,
       "print_size_mm": [
-        150.0,
+        149.79998779296875,
         81.60000228881836,
-        94.5
+        98.19999694824219
       ],
       "settings": {}
     },
     {
-      "name": "key_back_1",
-      "object": "key_back_1",
+      "name": "bridge_back_1",
+      "object": "bridge_back_1",
       "plate": 5,
       "color": "#FF6A1A",
       "filament": 2,
       "print_size_mm": [
-        23.79999542236328,
-        17.743846893310547,
-        6.0
+        36.0,
+        56.00000190734863,
+        4.5
       ],
       "settings": {}
     },
     {
-      "name": "key_bot_1",
-      "object": "key_bot_1",
+      "name": "bridge_back_2",
+      "object": "bridge_back_2",
       "plate": 5,
       "color": "#FF6A1A",
       "filament": 2,
       "print_size_mm": [
-        24.593833923339844,
-        23.899999618530273,
-        5.099999904632568
+        36.0,
+        56.00000190734863,
+        4.5
       ],
       "settings": {}
     },
     {
-      "name": "key_back_2",
-      "object": "key_back_2",
+      "name": "bridge_back_3",
+      "object": "bridge_back_3",
       "plate": 5,
       "color": "#FF6A1A",
       "filament": 2,
       "print_size_mm": [
-        23.79998779296875,
-        17.743846893310547,
-        6.0
+        36.0,
+        56.00000190734863,
+        4.5
       ],
       "settings": {}
     },
     {
-      "name": "key_bot_2",
-      "object": "key_bot_2",
+      "name": "bridge_back_4",
+      "object": "bridge_back_4",
       "plate": 5,
       "color": "#FF6A1A",
       "filament": 2,
       "print_size_mm": [
-        24.59381103515625,
-        23.899999618530273,
-        5.099999904632568
+        36.0,
+        56.00000190734863,
+        4.5
       ],
       "settings": {}
     },
     {
-      "name": "key_back_3",
-      "object": "key_back_3",
+      "name": "bridge_bot_1",
+      "object": "bridge_bot_1",
       "plate": 5,
       "color": "#FF6A1A",
       "filament": 2,
       "print_size_mm": [
-        23.79998779296875,
-        17.743846893310547,
-        6.0
+        35.600006103515625,
+        21.799999237060547,
+        3.800001859664917
       ],
       "settings": {}
     },
     {
-      "name": "key_bot_3",
-      "object": "key_bot_3",
+      "name": "bridge_bot_2",
+      "object": "bridge_bot_2",
       "plate": 5,
       "color": "#FF6A1A",
       "filament": 2,
       "print_size_mm": [
-        24.59381103515625,
-        23.899999618530273,
-        5.099999904632568
+        35.5999755859375,
+        21.799999237060547,
+        3.800001859664917
       ],
       "settings": {}
     },
     {
-      "name": "key_back_4",
-      "object": "key_back_4",
+      "name": "bridge_bot_3",
+      "object": "bridge_bot_3",
       "plate": 5,
       "color": "#FF6A1A",
       "filament": 2,
       "print_size_mm": [
-        23.800048828125,
-        17.743846893310547,
-        6.0
+        35.5999755859375,
+        21.799999237060547,
+        3.800001859664917
       ],
       "settings": {}
     },
     {
-      "name": "key_bot_4",
-      "object": "key_bot_4",
+      "name": "bridge_bot_4",
+      "object": "bridge_bot_4",
       "plate": 5,
       "color": "#FF6A1A",
       "filament": 2,
       "print_size_mm": [
-        24.5938720703125,
-        23.899999618530273,
-        5.099999904632568
+        35.5999755859375,
+        21.799999237060547,
+        3.800001859664917
       ],
       "settings": {}
     }
@@ -2218,64 +2428,64 @@
     "returncode": 0,
     "output_3mf": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\slice\\modular_desktop_organizer_desk.gcode.3mf",
     "output_project_3mf": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\slice\\modular_desktop_organizer_desk.3mf",
-    "output_size_bytes": 6794994
+    "output_size_bytes": 10259452
   },
   "inspection": {
     "plates": [
       {
         "index": 1,
         "gcode_path": "Metadata/plate_1.gcode",
-        "gcode_bytes": 17188532,
+        "gcode_bytes": 19192321,
         "md5_ok": true,
         "png_path": "Metadata/plate_1.png",
-        "estimated_time": "9h 5m 50s",
-        "filament_g": 436.4,
-        "filament_mm": "143993.73",
+        "estimated_time": "9h 57m 2s",
+        "filament_g": 473.03,
+        "filament_mm": "156080.23",
         "layer_count": 689
       },
       {
         "index": 2,
         "gcode_path": "Metadata/plate_2.gcode",
-        "gcode_bytes": 10730423,
+        "gcode_bytes": 13804482,
         "md5_ok": true,
         "png_path": "Metadata/plate_2.png",
-        "estimated_time": "6h 42m 21s",
-        "filament_g": 327.2,
-        "filament_mm": "107962.14",
+        "estimated_time": "8h 25m 3s",
+        "filament_g": 419.12,
+        "filament_mm": "138295.09",
         "layer_count": 689
       },
       {
         "index": 3,
         "gcode_path": "Metadata/plate_3.gcode",
-        "gcode_bytes": 11776730,
+        "gcode_bytes": 16507070,
         "md5_ok": true,
         "png_path": "Metadata/plate_3.png",
-        "estimated_time": "6h 49m 56s",
-        "filament_g": 318.71,
-        "filament_mm": "105161.17",
+        "estimated_time": "8h 49m 56s",
+        "filament_g": 412.69,
+        "filament_mm": "136170.48",
         "layer_count": 689
       },
       {
         "index": 4,
         "gcode_path": "Metadata/plate_4.gcode",
-        "gcode_bytes": 3431029,
+        "gcode_bytes": 3505355,
         "md5_ok": true,
         "png_path": "Metadata/plate_4.png",
-        "estimated_time": "2h 15m 59s",
-        "filament_g": 84.53,
-        "filament_mm": "27891.67,1555.38",
+        "estimated_time": "2h 16m 1s",
+        "filament_g": 83.25,
+        "filament_mm": "27468.30,1550.69",
         "layer_count": 238
       },
       {
         "index": 5,
         "gcode_path": "Metadata/plate_5.gcode",
-        "gcode_bytes": 5485478,
+        "gcode_bytes": 8538030,
         "md5_ok": true,
         "png_path": "Metadata/plate_5.png",
-        "estimated_time": "2h 42m 43s",
-        "filament_g": 104.8,
-        "filament_mm": "34581.04",
-        "layer_count": 471
+        "estimated_time": "3h 43m 1s",
+        "filament_g": 148.42,
+        "filament_mm": "48974.42",
+        "layer_count": 591
       }
     ],
     "path": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\slice\\modular_desktop_organizer_desk.gcode.3mf"
@@ -2288,15 +2498,15 @@
         "mod_5_hub"
       ],
       "png": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\slice\\modular_desktop_organizer_desk_plate_1.png",
-      "estimated_time": "9h 5m 50s",
-      "estimated_minutes": 545.8,
-      "filament_g": 436.4,
+      "estimated_time": "9h 57m 2s",
+      "estimated_minutes": 597.0,
+      "filament_g": 473.03,
       "layer_count": 689,
       "printed_layers": 689,
       "max_z_mm": 137.8,
-      "first_layer_mm": 1549.5681699999895,
-      "total_extruded_mm": 143993.71913000042,
-      "max_layer_growth": 3.3538872380967693,
+      "first_layer_mm": 1620.412479999985,
+      "total_extruded_mm": 156080.21946999995,
+      "max_layer_growth": 3.4104598560477037,
       "max_layer_growth_z": 5.2
     },
     {
@@ -2306,15 +2516,15 @@
         "mod_3_spk_m"
       ],
       "png": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\slice\\modular_desktop_organizer_desk_plate_2.png",
-      "estimated_time": "6h 42m 21s",
-      "estimated_minutes": 402.4,
-      "filament_g": 327.2,
+      "estimated_time": "8h 25m 3s",
+      "estimated_minutes": 505.1,
+      "filament_g": 419.12,
       "layer_count": 689,
       "printed_layers": 689,
       "max_z_mm": 137.8,
-      "first_layer_mm": 1957.281729999912,
-      "total_extruded_mm": 107962.13320000001,
-      "max_layer_growth": 5.646900315951295,
+      "first_layer_mm": 2187.3096699999664,
+      "total_extruded_mm": 138295.0850500002,
+      "max_layer_growth": 4.925893313212125,
       "max_layer_growth_z": 5.2
     },
     {
@@ -2323,19 +2533,21 @@
         "mod_4_spk_r",
         "kb_stand_l",
         "kb_stand_r",
+        "front_pillar_l",
+        "front_pillar_r",
         "watch_dock"
       ],
       "png": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\slice\\modular_desktop_organizer_desk_plate_3.png",
-      "estimated_time": "6h 49m 56s",
-      "estimated_minutes": 409.9,
-      "filament_g": 318.71,
+      "estimated_time": "8h 49m 56s",
+      "estimated_minutes": 529.9,
+      "filament_g": 412.69,
       "layer_count": 689,
       "printed_layers": 689,
       "max_z_mm": 137.8,
-      "first_layer_mm": 1809.3851299999558,
-      "total_extruded_mm": 105161.15936999992,
-      "max_layer_growth": 3.323463932803155,
-      "max_layer_growth_z": 5.2
+      "first_layer_mm": 2173.097759999943,
+      "total_extruded_mm": 136170.47037,
+      "max_layer_growth": 2.9566926469183317,
+      "max_layer_growth_z": 59.2
     },
     {
       "plate": 4,
@@ -2343,15 +2555,15 @@
         "drawer_body"
       ],
       "png": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\slice\\modular_desktop_organizer_desk_plate_4.png",
-      "estimated_time": "2h 15m 59s",
+      "estimated_time": "2h 16m 1s",
       "estimated_minutes": 136.0,
-      "filament_g": 89.24,
+      "filament_g": 87.95,
       "layer_count": 238,
       "printed_layers": 238,
       "max_z_mm": 47.6,
-      "first_layer_mm": 851.3402599999877,
-      "total_extruded_mm": 29447.047669999938,
-      "max_layer_growth": 5.897291561412679,
+      "first_layer_mm": 839.7820599999943,
+      "total_extruded_mm": 29018.987230000006,
+      "max_layer_growth": 5.934709036190156,
       "max_layer_growth_z": 2.2
     },
     {
@@ -2359,53 +2571,53 @@
       "objects": [
         "retractable_case",
         "hub_rear_plate",
-        "key_back_1",
-        "key_bot_1",
-        "key_back_2",
-        "key_bot_2",
-        "key_back_3",
-        "key_bot_3",
-        "key_back_4",
-        "key_bot_4"
+        "bridge_back_1",
+        "bridge_back_2",
+        "bridge_back_3",
+        "bridge_back_4",
+        "bridge_bot_1",
+        "bridge_bot_2",
+        "bridge_bot_3",
+        "bridge_bot_4"
       ],
       "png": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\slice\\modular_desktop_organizer_desk_plate_5.png",
-      "estimated_time": "2h 42m 43s",
-      "estimated_minutes": 162.7,
-      "filament_g": 104.8,
-      "layer_count": 471,
-      "printed_layers": 471,
-      "max_z_mm": 94.2,
-      "first_layer_mm": 1110.8287800000144,
-      "total_extruded_mm": 34581.037310000036,
-      "max_layer_growth": 2.6447425510477642,
-      "max_layer_growth_z": 5.2
+      "estimated_time": "3h 43m 1s",
+      "estimated_minutes": 223.0,
+      "filament_g": 148.42,
+      "layer_count": 591,
+      "printed_layers": 591,
+      "max_z_mm": 118.2,
+      "first_layer_mm": 1819.5288899999507,
+      "total_extruded_mm": 48974.41607999977,
+      "max_layer_growth": 4.4164986291839385,
+      "max_layer_growth_z": 5.0
     }
   ],
   "plate_png": "C:\\Users\\Windows\\print3d\\jobs\\modular_desktop_organizer_desk\\slice\\modular_desktop_organizer_desk_plate_1.png",
   "slice_metrics": {
-    "estimated_minutes": 1656.8,
-    "filament_g": 1276.35,
+    "estimated_minutes": 1991.0,
+    "filament_g": 1541.21,
     "plates": 5
   },
   "advice": [
     {
       "code": "duration",
       "severity": "note",
-      "message": "Estimated 546 min.",
+      "message": "Estimated 597 min.",
       "fix": "Scale the part down or raise layer height if that is longer than you want.",
       "part": null
     },
     {
       "code": "duration",
       "severity": "note",
-      "message": "Estimated 402 min.",
+      "message": "Estimated 505 min.",
       "fix": "Scale the part down or raise layer height if that is longer than you want.",
       "part": null
     },
     {
       "code": "duration",
       "severity": "note",
-      "message": "Estimated 410 min.",
+      "message": "Estimated 530 min.",
       "fix": "Scale the part down or raise layer height if that is longer than you want.",
       "part": null
     }
